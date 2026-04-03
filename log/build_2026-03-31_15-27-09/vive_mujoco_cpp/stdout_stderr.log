@@ -1,0 +1,18 @@
+[100%] Built target vive_mujoco_viewer
+-- Install configuration: ""
+-- Up-to-date: /home/jongwon/vive_ws/install/vive_mujoco_cpp/lib/vive_mujoco_cpp/vive_mujoco_viewer
+-- Up-to-date: /home/jongwon/vive_ws/install/vive_mujoco_cpp/share/vive_mujoco_cpp/model
+-- Installing: /home/jongwon/vive_ws/install/vive_mujoco_cpp/share/vive_mujoco_cpp/model/vive_view.xml
+-- Up-to-date: /home/jongwon/vive_ws/install/vive_mujoco_cpp/share/ament_index/resource_index/package_run_dependencies/vive_mujoco_cpp
+-- Up-to-date: /home/jongwon/vive_ws/install/vive_mujoco_cpp/share/ament_index/resource_index/parent_prefix_path/vive_mujoco_cpp
+-- Up-to-date: /home/jongwon/vive_ws/install/vive_mujoco_cpp/share/vive_mujoco_cpp/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/jongwon/vive_ws/install/vive_mujoco_cpp/share/vive_mujoco_cpp/environment/path.dsv
+-- Up-to-date: /home/jongwon/vive_ws/install/vive_mujoco_cpp/share/vive_mujoco_cpp/local_setup.bash
+-- Up-to-date: /home/jongwon/vive_ws/install/vive_mujoco_cpp/share/vive_mujoco_cpp/local_setup.sh
+-- Up-to-date: /home/jongwon/vive_ws/install/vive_mujoco_cpp/share/vive_mujoco_cpp/local_setup.zsh
+-- Up-to-date: /home/jongwon/vive_ws/install/vive_mujoco_cpp/share/vive_mujoco_cpp/local_setup.dsv
+-- Installing: /home/jongwon/vive_ws/install/vive_mujoco_cpp/share/vive_mujoco_cpp/package.dsv
+-- Up-to-date: /home/jongwon/vive_ws/install/vive_mujoco_cpp/share/ament_index/resource_index/packages/vive_mujoco_cpp
+-- Up-to-date: /home/jongwon/vive_ws/install/vive_mujoco_cpp/share/vive_mujoco_cpp/cmake/vive_mujoco_cppConfig.cmake
+-- Up-to-date: /home/jongwon/vive_ws/install/vive_mujoco_cpp/share/vive_mujoco_cpp/cmake/vive_mujoco_cppConfig-version.cmake
+-- Up-to-date: /home/jongwon/vive_ws/install/vive_mujoco_cpp/share/vive_mujoco_cpp/package.xml

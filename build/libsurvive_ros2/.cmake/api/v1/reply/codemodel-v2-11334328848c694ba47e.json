@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-c68e9e9a58352359db8b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "libsurvive_ros2",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "libsurvive::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libsurvive-12db60270e08bbddd425.json",
+					"name" : "libsurvive",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libsurvive_ros2_component::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libsurvive_ros2_component-b51443c19f415266ebb6.json",
+					"name" : "libsurvive_ros2_component",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libsurvive_ros2_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libsurvive_ros2_node-dbc7da7da761e029217b.json",
+					"name" : "libsurvive_ros2_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libsurvive_ros2_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libsurvive_ros2_uninstall-1a1de7648353abde7f24.json",
+					"name" : "libsurvive_ros2_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-ce8364978fb3ce16b23d.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/jongwon/vive_ws/build/libsurvive_ros2",
+		"source" : "/home/jongwon/vive_ws/src/libsurvive_ros2"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

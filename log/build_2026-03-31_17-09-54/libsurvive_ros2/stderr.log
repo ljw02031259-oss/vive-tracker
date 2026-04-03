@@ -1,0 +1,87 @@
+Cloning into 'libsurvive'...
+HEAD is now at 32cf62c initialize variables before logging
+[0m-- Option: DO_CORE_BUILD: OFF[0m
+[0m-- Option: BUILD_STATIC: OFF[0m
+[0m-- Option: USE_SINGLE_PRECISION: OFF[0m
+[0m-- Option: ENABLE_WARNINGS_AS_ERRORS: OFF[0m
+[0m-- Option: USE_HIDAPI: OFF[0m
+[0m-- Option: USE_ASAN: OFF[0m
+[0m-- Option: USE_MSAN: OFF[0m
+[0m-- Option: ENABLE_TESTS: OFF[0m
+[0m-- Option: USE_HEX_FLOAT_PRINTF: OFF[0m
+[0m-- Option: USE_OPENCV: OFF[0m
+[0m-- Option: USE_COLUMN_MAJOR_MATRICES: OFF[0m
+[0m-- Option: USE_CPU_TUNE: OFF[0m
+[0m-- Option: USE_OPENBLAS: [0m
+[0m-- Option: BUILD_LH1_SUPPORT: ON[0m
+[0m-- Option: BUILD_GATT_SUPPORT: [0m
+[0m-- Option: BUILD_APPLICATIONS: ON[0m
+[0m-- CNMatrix option: DOWNLOAD_EIGEN: ON[0m
+[0m-- CNMatrix option: USE_EIGEN: ON[0m
+[0m-- CNMatrix option: USE_COLUMN_MAJOR_MATRICES: OFF[0m
+[0m-- CNMatrix option: USE_SINGLE_PRECISION: OFF[0m
+[0mFound system eigen[0m
+[0m-- CNMatrix option: USE_OPENBLAS: OFF[0m
+[0mCould not find cblas[0m
+[0mCould not find openblas[0m
+[0mCould not find lapacke[0m
+[0mSearching for 'cblas.h'; found at CBLAS_FULL_PATH-NOTFOUND[0m
+[0mUsing eigen backend[0m
+[33mCMake Warning at libs/cnkalman/CMakeLists.txt:27 (find_package):
+  By not providing "Findsciplot.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "sciplot", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "sciplot"
+  (requested version 0.3.1) with any of the following names:
+
+    sciplotConfig.cmake
+    sciplot-config.cmake
+
+  Add the installation prefix of "sciplot" to CMAKE_PREFIX_PATH or set
+  "sciplot_DIR" to a directory containing one of the above files.  If
+  "sciplot" provides a separate development package or SDK, be sure it has
+  been installed.
+
+[0m
+[0mCould not find sciplot[0m
+[0mCould not find cblas[0m
+[0mCould not find openblas[0m
+[0mCould not find lapacke[0m
+[0mSearching for 'cblas.h'; found at CBLAS_FULL_PATH-NOTFOUND[0m
+[0mUsing eigen backend[0m
+[0mUsing provided /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/src/./generated/common_math.gen.h[0m
+[0mUsing provided /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/src/./generated/kalman_kinematics.gen.h[0m
+[0mUsing provided /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/src/./generated/lighthouse_model.gen.h[0m
+[0mUsing provided /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/src/./generated/imu_model.gen.h[0m
+[0mUsing versioned libusb dir[0m
+[0m-- Option: ENABLE_driver_dummy: ON[0m
+[0m-- Option: ENABLE_driver_vive: ON[0m
+[0m-- Option: ENABLE_driver_simulator: ON[0m
+[0m-- Option: ENABLE_driver_playback: ON[0m
+[0m-- Option: ENABLE_disambiguator_statebased: ON[0m
+[0m-- Option: ENABLE_poser_dummy: ON[0m
+[0m-- Option: ENABLE_poser_mpfit: ON[0m
+[0m-- Option: ENABLE_poser_kalman_only: ON[0m
+[0m-- Option: ENABLE_poser_barycentric_svd: ON[0m
+[0m-- Option: ENABLE_driver_global_scene_solver: ON[0m
+[0m-- Option: ENABLE_driver_udp: ON[0m
+[0m-- Option: ENABLE_driver_usbmon: ON[0m
+[0m-- Option: ENABLE_survive-cli: ON[0m
+[0m-- Option: ENABLE_api_example: ON[0m
+[0m-- Option: ENABLE_sensors-readout: ON[0m
+[0m-- Option: ENABLE_survive-solver: ON[0m
+[0m-- Option: ENABLE_survive-buttons: ON[0m
+[01m[K/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/src/survive_optimizer.c:1844:98:[m[K [01;35m[Kwarning: [m[Kargument 4 of type ‘[01m[Kconst double *[m[K’ declared as a pointer [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Warray-parameter=-Warray-parameter=]8;;[m[K]
+ 1844 | void survive_optimizer_set_cam_up_vector(survive_optimizer *ctx, int i, FLT variance, [01;35m[Kconst FLT *up[m[K) {
+      |                                                                                       [01;35m[K~~~~~~~~~~~^~[m[K
+In file included from [01m[K/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/src/survive_optimizer.c:3[m[K:
+[01m[K/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/include/libsurvive/survive_optimizer.h:278:132:[m[K [01;36m[Knote: [m[Kpreviously declared as an array ‘[01m[Kconst double[3][m[K’
+  278 |                                                                                                                 [01;36m[Kconst LinmathVec3d up[m[K);
+      |                                                                                                                 [01;36m[K~~~~~~~~~~~~~~~~~~~^~[m[K
+[01m[K/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/src/survive_optimizer.c:1859:98:[m[K [01;35m[Kwarning: [m[Kargument 4 of type ‘[01m[Kconst double *[m[K’ declared as a pointer [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Warray-parameter=-Warray-parameter=]8;;[m[K]
+ 1859 | void survive_optimizer_set_obj_up_vector(survive_optimizer *ctx, int i, FLT variance, [01;35m[Kconst FLT *up[m[K) {
+      |                                                                                       [01;35m[K~~~~~~~~~~~^~[m[K
+[01m[K/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/include/libsurvive/survive_optimizer.h:280:132:[m[K [01;36m[Knote: [m[Kpreviously declared as an array ‘[01m[Kconst double[3][m[K’
+  280 |                                                                                                                 [01;36m[Kconst LinmathVec3d up[m[K);
+      |                                                                                                                 [01;36m[K~~~~~~~~~~~~~~~~~~~^~[m[K

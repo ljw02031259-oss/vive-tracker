@@ -1,0 +1,525 @@
+[0.020s] Invoking command in '/home/jongwon/vive_ws/build/libsurvive_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy:/home/jongwon/ros2_jazzy/install/rqt_bag_plugins:/home/jongwon/ros2_jazzy/install/launch_testing_examples:/home/jongwon/ros2_jazzy/install/ros2bag:/home/jongwon/ros2_jazzy/install/rqt_bag:/home/jongwon/ros2_jazzy/install/rosbag2_examples_py:/home/jongwon/ros2_jazzy/install/tracetools_test:/home/jongwon/ros2_jazzy/install/tracetools_launch:/home/jongwon/ros2_jazzy/install/topic_monitor:/home/jongwon/ros2_jazzy/install/tf2_tools:/home/jongwon/ros2_jazzy/install/examples_tf2_py:/home/jongwon/ros2_jazzy/install/tf2_ros_py:/home/jongwon/ros2_jazzy/install/examples_rclpy_pointcloud_publisher:/home/jongwon/ros2_jazzy/install/sensor_msgs_py:/home/jongwon/ros2_jazzy/install/quality_of_service_demo_py:/home/jongwon/ros2_jazzy/install/camera_info_manager_py:/home/jongwon/ros2_jazzy/install/rqt_plot:/home/jongwon/ros2_jazzy/install/ros2doctor:/home/jongwon/ros2_jazzy/install/lifecycle_py:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_subscriber:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_service:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_publisher:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_client:/home/jongwon/ros2_jazzy/install/examples_rclpy_executors:/home/jongwon/ros2_jazzy/install/demo_nodes_py:/home/jongwon/ros2_jazzy/install/rqt:/home/jongwon/ros2_jazzy/install/ros2component:/home/jongwon/ros2_jazzy/install/sros2:/home/jongwon/ros2_jazzy/install/rqt_topic:/home/jongwon/ros2_jazzy/install/rqt_srv:/home/jongwon/ros2_jazzy/install/rqt_shell:/home/jongwon/ros2_jazzy/install/rqt_service_caller:/home/jongwon/ros2_jazzy/install/rqt_reconfigure:/home/jongwon/ros2_jazzy/install/rqt_py_console:/home/jongwon/ros2_jazzy/install/rqt_publisher:/home/jongwon/ros2_jazzy/install/rqt_action:/home/jongwon/ros2_jazzy/install/rqt_msg:/home/jongwon/ros2_jazzy/install/rqt_console:/home/jongwon/ros2_jazzy/install/rqt_graph:/home/jongwon/ros2_jazzy/install/rqt_gui_py:/home/jongwon/ros2_jazzy/install/rqt_gui:/home/jongwon/ros2_jazzy/install/ros2trace:/home/jongwon/ros2_jazzy/install/ros2param:/home/jongwon/ros2_jazzy/install/ros2lifecycle:/home/jongwon/ros2_jazzy/install/ros2service:/home/jongwon/ros2_jazzy/install/ros2topic:/home/jongwon/ros2_jazzy/install/ros2test:/home/jongwon/ros2_jazzy/install/ros2run:/home/jongwon/ros2_jazzy/install/ros2plugin:/home/jongwon/ros2_jazzy/install/ros2launch:/home/jongwon/ros2_jazzy/install/ros2pkg:/home/jongwon/ros2_jazzy/install/ros2node:/home/jongwon/ros2_jazzy/install/ros2multicast:/home/jongwon/ros2_jazzy/install/ros2interface:/home/jongwon/ros2_jazzy/install/ros2action:/home/jongwon/ros2_jazzy/install/ros2cli:/home/jongwon/ros2_jazzy/install/launch_testing_ros:/home/jongwon/ros2_jazzy/install/launch_ros:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_action_server:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_action_client:/home/jongwon/ros2_jazzy/install/examples_rclpy_guard_conditions:/home/jongwon/ros2_jazzy/install/action_tutorials_py:/home/jongwon/ros2_jazzy/install/ament_uncrustify:/home/jongwon/ros2_jazzy/install/tracetools_trace:/home/jongwon/ros2_jazzy/install/tracetools_read:/home/jongwon/ros2_jazzy/install/test_tracetools_launch:/home/jongwon/ros2_jazzy/install/test_ros2trace:/home/jongwon/ros2_jazzy/install/test_launch_ros:/home/jongwon/ros2_jazzy/install/rpyutils:/home/jongwon/ros2_jazzy/install/rosidl_runtime_py:/home/jongwon/ros2_jazzy/install/rosidl_pycommon:/home/jongwon/ros2_jazzy/install/rosidl_cli:/home/jongwon/ros2_jazzy/install/launch_pytest:/home/jongwon/ros2_jazzy/install/launch_testing:/home/jongwon/ros2_jazzy/install/launch_yaml:/home/jongwon/ros2_jazzy/install/launch_xml:/home/jongwon/ros2_jazzy/install/launch:/home/jongwon/ros2_jazzy/install/osrf_pycommon:/home/jongwon/ros2_jazzy/install/domain_coordinator:/home/jongwon/ros2_jazzy/install/ament_xmllint:/home/jongwon/ros2_jazzy/install/ament_pyflakes:/home/jongwon/ros2_jazzy/install/ament_pycodestyle:/home/jongwon/ros2_jazzy/install/ament_pep257:/home/jongwon/ros2_jazzy/install/ament_pclint:/home/jongwon/ros2_jazzy/install/ament_package:/home/jongwon/ros2_jazzy/install/ament_mypy:/home/jongwon/ros2_jazzy/install/ament_lint_cmake:/home/jongwon/ros2_jazzy/install/ament_flake8:/home/jongwon/ros2_jazzy/install/ament_copyright:/home/jongwon/ros2_jazzy/install/ament_lint:/home/jongwon/ros2_jazzy/install/ament_index_python:/home/jongwon/ros2_jazzy/install/ament_cpplint:/home/jongwon/ros2_jazzy/install/ament_cppcheck:/home/jongwon/ros2_jazzy/install/ament_clang_tidy:/home/jongwon/ros2_jazzy/install/ament_clang_format DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jongwon/vive_ws/src/libsurvive_ros2 -DCMAKE_INSTALL_PREFIX=/home/jongwon/vive_ws/install/libsurvive_ros2
+[0.084s] -- The C compiler identification is GNU 13.3.0
+[0.127s] -- The CXX compiler identification is GNU 13.3.0
+[0.149s] -- Detecting C compiler ABI info
+[0.241s] -- Detecting C compiler ABI info - done
+[0.248s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.249s] -- Detecting C compile features
+[0.249s] -- Detecting C compile features - done
+[0.258s] -- Detecting CXX compiler ABI info
+[0.365s] -- Detecting CXX compiler ABI info - done
+[0.372s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.372s] -- Detecting CXX compile features
+[0.372s] -- Detecting CXX compile features - done
+[0.403s] -- Found ament_cmake: 2.5.6 (/home/jongwon/ros2_jazzy/install/ament_cmake/share/ament_cmake/cmake)
+[0.757s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.975s] -- Found rclcpp: 28.1.18 (/home/jongwon/ros2_jazzy/install/rclcpp/share/rclcpp/cmake)
+[1.045s] -- Found rosidl_generator_c: 4.6.7 (/home/jongwon/ros2_jazzy/install/rosidl_generator_c/share/rosidl_generator_c/cmake)
+[1.066s] -- Found rosidl_generator_cpp: 4.6.7 (/home/jongwon/ros2_jazzy/install/rosidl_generator_cpp/share/rosidl_generator_cpp/cmake)
+[1.107s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.149s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.258s] -- Found rmw_implementation_cmake: 7.3.3 (/home/jongwon/ros2_jazzy/install/rmw_implementation_cmake/share/rmw_implementation_cmake/cmake)
+[1.282s] -- Found rmw_fastrtps_cpp: 8.4.3 (/home/jongwon/ros2_jazzy/install/rmw_fastrtps_cpp/share/rmw_fastrtps_cpp/cmake)
+[1.434s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.463s] -- Found FastRTPS: /home/jongwon/ros2_jazzy/install/fastrtps/include (Required is at least version "2.13") 
+[1.514s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.593s] -- Found rclcpp_components: 28.1.18 (/home/jongwon/ros2_jazzy/install/rclcpp_components/share/rclcpp_components/cmake)
+[1.640s] -- Found diagnostic_msgs: 5.3.7 (/home/jongwon/ros2_jazzy/install/diagnostic_msgs/share/diagnostic_msgs/cmake)
+[1.676s] -- Found geometry_msgs: 5.3.7 (/home/jongwon/ros2_jazzy/install/geometry_msgs/share/geometry_msgs/cmake)
+[1.688s] -- Found sensor_msgs: 5.3.7 (/home/jongwon/ros2_jazzy/install/sensor_msgs/share/sensor_msgs/cmake)
+[1.711s] -- Found tf2: 0.36.20 (/home/jongwon/ros2_jazzy/install/tf2/share/tf2/cmake)
+[1.715s] -- Found tf2_ros: 0.36.20 (/home/jongwon/ros2_jazzy/install/tf2_ros/share/tf2_ros/cmake)
+[1.833s] -- Found ament_lint_auto: 0.17.4 (/home/jongwon/ros2_jazzy/install/ament_lint_auto/share/ament_lint_auto/cmake)
+[2.018s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.022s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.022s] -- Configured cppcheck include dirs: /home/jongwon/vive_ws/src/libsurvive_ros2/include
+[2.022s] -- Configured cppcheck exclude dirs and/or files: 
+[2.027s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.027s] -- Configured cpplint exclude dirs and/or files: 
+[2.030s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.030s] -- Configured 'flake8' exclude dirs and/or files: 
+[2.034s] -- Added test 'lint_cmake' to check CMake code style
+[2.036s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.041s] -- Added test 'uncrustify' to check C / C++ code style
+[2.041s] -- Configured uncrustify additional arguments: 
+[2.044s] -- Added test 'xmllint' to check XML markup files
+[2.052s] -- Configuring done (2.0s)
+[2.076s] -- Generating done (0.0s)
+[2.081s] -- Build files have been written to: /home/jongwon/vive_ws/build/libsurvive_ros2
+[2.089s] Invoked command in '/home/jongwon/vive_ws/build/libsurvive_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy:/home/jongwon/ros2_jazzy/install/rqt_bag_plugins:/home/jongwon/ros2_jazzy/install/launch_testing_examples:/home/jongwon/ros2_jazzy/install/ros2bag:/home/jongwon/ros2_jazzy/install/rqt_bag:/home/jongwon/ros2_jazzy/install/rosbag2_examples_py:/home/jongwon/ros2_jazzy/install/tracetools_test:/home/jongwon/ros2_jazzy/install/tracetools_launch:/home/jongwon/ros2_jazzy/install/topic_monitor:/home/jongwon/ros2_jazzy/install/tf2_tools:/home/jongwon/ros2_jazzy/install/examples_tf2_py:/home/jongwon/ros2_jazzy/install/tf2_ros_py:/home/jongwon/ros2_jazzy/install/examples_rclpy_pointcloud_publisher:/home/jongwon/ros2_jazzy/install/sensor_msgs_py:/home/jongwon/ros2_jazzy/install/quality_of_service_demo_py:/home/jongwon/ros2_jazzy/install/camera_info_manager_py:/home/jongwon/ros2_jazzy/install/rqt_plot:/home/jongwon/ros2_jazzy/install/ros2doctor:/home/jongwon/ros2_jazzy/install/lifecycle_py:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_subscriber:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_service:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_publisher:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_client:/home/jongwon/ros2_jazzy/install/examples_rclpy_executors:/home/jongwon/ros2_jazzy/install/demo_nodes_py:/home/jongwon/ros2_jazzy/install/rqt:/home/jongwon/ros2_jazzy/install/ros2component:/home/jongwon/ros2_jazzy/install/sros2:/home/jongwon/ros2_jazzy/install/rqt_topic:/home/jongwon/ros2_jazzy/install/rqt_srv:/home/jongwon/ros2_jazzy/install/rqt_shell:/home/jongwon/ros2_jazzy/install/rqt_service_caller:/home/jongwon/ros2_jazzy/install/rqt_reconfigure:/home/jongwon/ros2_jazzy/install/rqt_py_console:/home/jongwon/ros2_jazzy/install/rqt_publisher:/home/jongwon/ros2_jazzy/install/rqt_action:/home/jongwon/ros2_jazzy/install/rqt_msg:/home/jongwon/ros2_jazzy/install/rqt_console:/home/jongwon/ros2_jazzy/install/rqt_graph:/home/jongwon/ros2_jazzy/install/rqt_gui_py:/home/jongwon/ros2_jazzy/install/rqt_gui:/home/jongwon/ros2_jazzy/install/ros2trace:/home/jongwon/ros2_jazzy/install/ros2param:/home/jongwon/ros2_jazzy/install/ros2lifecycle:/home/jongwon/ros2_jazzy/install/ros2service:/home/jongwon/ros2_jazzy/install/ros2topic:/home/jongwon/ros2_jazzy/install/ros2test:/home/jongwon/ros2_jazzy/install/ros2run:/home/jongwon/ros2_jazzy/install/ros2plugin:/home/jongwon/ros2_jazzy/install/ros2launch:/home/jongwon/ros2_jazzy/install/ros2pkg:/home/jongwon/ros2_jazzy/install/ros2node:/home/jongwon/ros2_jazzy/install/ros2multicast:/home/jongwon/ros2_jazzy/install/ros2interface:/home/jongwon/ros2_jazzy/install/ros2action:/home/jongwon/ros2_jazzy/install/ros2cli:/home/jongwon/ros2_jazzy/install/launch_testing_ros:/home/jongwon/ros2_jazzy/install/launch_ros:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_action_server:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_action_client:/home/jongwon/ros2_jazzy/install/examples_rclpy_guard_conditions:/home/jongwon/ros2_jazzy/install/action_tutorials_py:/home/jongwon/ros2_jazzy/install/ament_uncrustify:/home/jongwon/ros2_jazzy/install/tracetools_trace:/home/jongwon/ros2_jazzy/install/tracetools_read:/home/jongwon/ros2_jazzy/install/test_tracetools_launch:/home/jongwon/ros2_jazzy/install/test_ros2trace:/home/jongwon/ros2_jazzy/install/test_launch_ros:/home/jongwon/ros2_jazzy/install/rpyutils:/home/jongwon/ros2_jazzy/install/rosidl_runtime_py:/home/jongwon/ros2_jazzy/install/rosidl_pycommon:/home/jongwon/ros2_jazzy/install/rosidl_cli:/home/jongwon/ros2_jazzy/install/launch_pytest:/home/jongwon/ros2_jazzy/install/launch_testing:/home/jongwon/ros2_jazzy/install/launch_yaml:/home/jongwon/ros2_jazzy/install/launch_xml:/home/jongwon/ros2_jazzy/install/launch:/home/jongwon/ros2_jazzy/install/osrf_pycommon:/home/jongwon/ros2_jazzy/install/domain_coordinator:/home/jongwon/ros2_jazzy/install/ament_xmllint:/home/jongwon/ros2_jazzy/install/ament_pyflakes:/home/jongwon/ros2_jazzy/install/ament_pycodestyle:/home/jongwon/ros2_jazzy/install/ament_pep257:/home/jongwon/ros2_jazzy/install/ament_pclint:/home/jongwon/ros2_jazzy/install/ament_package:/home/jongwon/ros2_jazzy/install/ament_mypy:/home/jongwon/ros2_jazzy/install/ament_lint_cmake:/home/jongwon/ros2_jazzy/install/ament_flake8:/home/jongwon/ros2_jazzy/install/ament_copyright:/home/jongwon/ros2_jazzy/install/ament_lint:/home/jongwon/ros2_jazzy/install/ament_index_python:/home/jongwon/ros2_jazzy/install/ament_cpplint:/home/jongwon/ros2_jazzy/install/ament_cppcheck:/home/jongwon/ros2_jazzy/install/ament_clang_tidy:/home/jongwon/ros2_jazzy/install/ament_clang_format DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jongwon/vive_ws/src/libsurvive_ros2 -DCMAKE_INSTALL_PREFIX=/home/jongwon/vive_ws/install/libsurvive_ros2
+[2.091s] Invoking command in '/home/jongwon/vive_ws/build/libsurvive_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy:/home/jongwon/ros2_jazzy/install/rqt_bag_plugins:/home/jongwon/ros2_jazzy/install/launch_testing_examples:/home/jongwon/ros2_jazzy/install/ros2bag:/home/jongwon/ros2_jazzy/install/rqt_bag:/home/jongwon/ros2_jazzy/install/rosbag2_examples_py:/home/jongwon/ros2_jazzy/install/tracetools_test:/home/jongwon/ros2_jazzy/install/tracetools_launch:/home/jongwon/ros2_jazzy/install/topic_monitor:/home/jongwon/ros2_jazzy/install/tf2_tools:/home/jongwon/ros2_jazzy/install/examples_tf2_py:/home/jongwon/ros2_jazzy/install/tf2_ros_py:/home/jongwon/ros2_jazzy/install/examples_rclpy_pointcloud_publisher:/home/jongwon/ros2_jazzy/install/sensor_msgs_py:/home/jongwon/ros2_jazzy/install/quality_of_service_demo_py:/home/jongwon/ros2_jazzy/install/camera_info_manager_py:/home/jongwon/ros2_jazzy/install/rqt_plot:/home/jongwon/ros2_jazzy/install/ros2doctor:/home/jongwon/ros2_jazzy/install/lifecycle_py:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_subscriber:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_service:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_publisher:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_client:/home/jongwon/ros2_jazzy/install/examples_rclpy_executors:/home/jongwon/ros2_jazzy/install/demo_nodes_py:/home/jongwon/ros2_jazzy/install/rqt:/home/jongwon/ros2_jazzy/install/ros2component:/home/jongwon/ros2_jazzy/install/sros2:/home/jongwon/ros2_jazzy/install/rqt_topic:/home/jongwon/ros2_jazzy/install/rqt_srv:/home/jongwon/ros2_jazzy/install/rqt_shell:/home/jongwon/ros2_jazzy/install/rqt_service_caller:/home/jongwon/ros2_jazzy/install/rqt_reconfigure:/home/jongwon/ros2_jazzy/install/rqt_py_console:/home/jongwon/ros2_jazzy/install/rqt_publisher:/home/jongwon/ros2_jazzy/install/rqt_action:/home/jongwon/ros2_jazzy/install/rqt_msg:/home/jongwon/ros2_jazzy/install/rqt_console:/home/jongwon/ros2_jazzy/install/rqt_graph:/home/jongwon/ros2_jazzy/install/rqt_gui_py:/home/jongwon/ros2_jazzy/install/rqt_gui:/home/jongwon/ros2_jazzy/install/ros2trace:/home/jongwon/ros2_jazzy/install/ros2param:/home/jongwon/ros2_jazzy/install/ros2lifecycle:/home/jongwon/ros2_jazzy/install/ros2service:/home/jongwon/ros2_jazzy/install/ros2topic:/home/jongwon/ros2_jazzy/install/ros2test:/home/jongwon/ros2_jazzy/install/ros2run:/home/jongwon/ros2_jazzy/install/ros2plugin:/home/jongwon/ros2_jazzy/install/ros2launch:/home/jongwon/ros2_jazzy/install/ros2pkg:/home/jongwon/ros2_jazzy/install/ros2node:/home/jongwon/ros2_jazzy/install/ros2multicast:/home/jongwon/ros2_jazzy/install/ros2interface:/home/jongwon/ros2_jazzy/install/ros2action:/home/jongwon/ros2_jazzy/install/ros2cli:/home/jongwon/ros2_jazzy/install/launch_testing_ros:/home/jongwon/ros2_jazzy/install/launch_ros:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_action_server:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_action_client:/home/jongwon/ros2_jazzy/install/examples_rclpy_guard_conditions:/home/jongwon/ros2_jazzy/install/action_tutorials_py:/home/jongwon/ros2_jazzy/install/ament_uncrustify:/home/jongwon/ros2_jazzy/install/tracetools_trace:/home/jongwon/ros2_jazzy/install/tracetools_read:/home/jongwon/ros2_jazzy/install/test_tracetools_launch:/home/jongwon/ros2_jazzy/install/test_ros2trace:/home/jongwon/ros2_jazzy/install/test_launch_ros:/home/jongwon/ros2_jazzy/install/rpyutils:/home/jongwon/ros2_jazzy/install/rosidl_runtime_py:/home/jongwon/ros2_jazzy/install/rosidl_pycommon:/home/jongwon/ros2_jazzy/install/rosidl_cli:/home/jongwon/ros2_jazzy/install/launch_pytest:/home/jongwon/ros2_jazzy/install/launch_testing:/home/jongwon/ros2_jazzy/install/launch_yaml:/home/jongwon/ros2_jazzy/install/launch_xml:/home/jongwon/ros2_jazzy/install/launch:/home/jongwon/ros2_jazzy/install/osrf_pycommon:/home/jongwon/ros2_jazzy/install/domain_coordinator:/home/jongwon/ros2_jazzy/install/ament_xmllint:/home/jongwon/ros2_jazzy/install/ament_pyflakes:/home/jongwon/ros2_jazzy/install/ament_pycodestyle:/home/jongwon/ros2_jazzy/install/ament_pep257:/home/jongwon/ros2_jazzy/install/ament_pclint:/home/jongwon/ros2_jazzy/install/ament_package:/home/jongwon/ros2_jazzy/install/ament_mypy:/home/jongwon/ros2_jazzy/install/ament_lint_cmake:/home/jongwon/ros2_jazzy/install/ament_flake8:/home/jongwon/ros2_jazzy/install/ament_copyright:/home/jongwon/ros2_jazzy/install/ament_lint:/home/jongwon/ros2_jazzy/install/ament_index_python:/home/jongwon/ros2_jazzy/install/ament_cpplint:/home/jongwon/ros2_jazzy/install/ament_cppcheck:/home/jongwon/ros2_jazzy/install/ament_clang_tidy:/home/jongwon/ros2_jazzy/install/ament_clang_format DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jongwon/vive_ws/build/libsurvive_ros2 -- -j22 -l22
+[2.151s] [  8%] [34m[1mCreating directories for 'libsurvive'[0m
+[2.184s] [ 16%] [34m[1mPerforming download step (git clone) for 'libsurvive'[0m
+[2.215s] Cloning into 'libsurvive'...
+[4.748s] HEAD is now at 32cf62c initialize variables before logging
+[4.826s] [ 25%] [34m[1mPerforming update step for 'libsurvive'[0m
+[4.860s] [ 33%] [34m[1mNo patch step for 'libsurvive'[0m
+[4.889s] [ 41%] [34m[1mPerforming configure step for 'libsurvive'[0m
+[4.956s] -- The C compiler identification is GNU 13.3.0
+[4.995s] -- The CXX compiler identification is GNU 13.3.0
+[5.011s] -- Detecting C compiler ABI info
+[5.107s] -- Detecting C compiler ABI info - done
+[5.114s] -- Check for working C compiler: /usr/bin/cc - skipped
+[5.114s] -- Detecting C compile features
+[5.114s] -- Detecting C compile features - done
+[5.126s] -- Detecting CXX compiler ABI info
+[5.226s] -- Detecting CXX compiler ABI info - done
+[5.235s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[5.235s] -- Detecting CXX compile features
+[5.236s] -- Detecting CXX compile features - done
+[5.237s] [0m-- Option: DO_CORE_BUILD: OFF[0m
+[5.237s] [0m-- Option: BUILD_STATIC: OFF[0m
+[5.237s] [0m-- Option: USE_SINGLE_PRECISION: OFF[0m
+[5.237s] [0m-- Option: ENABLE_WARNINGS_AS_ERRORS: OFF[0m
+[5.238s] [0m-- Option: USE_HIDAPI: OFF[0m
+[5.238s] [0m-- Option: USE_ASAN: OFF[0m
+[5.238s] [0m-- Option: USE_MSAN: OFF[0m
+[5.238s] [0m-- Option: ENABLE_TESTS: OFF[0m
+[5.238s] [0m-- Option: USE_HEX_FLOAT_PRINTF: OFF[0m
+[5.238s] [0m-- Option: USE_OPENCV: OFF[0m
+[5.238s] [0m-- Option: USE_COLUMN_MAJOR_MATRICES: OFF[0m
+[5.238s] [0m-- Option: USE_CPU_TUNE: OFF[0m
+[5.242s] [0m-- Option: USE_OPENBLAS: [0m
+[5.242s] [0m-- Option: BUILD_LH1_SUPPORT: ON[0m
+[5.242s] -- Performing Test HAVE_GZVPRINTF
+[5.364s] -- Performing Test HAVE_GZVPRINTF - Success
+[5.365s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[5.467s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[5.467s] -- Found Threads: TRUE  
+[5.467s] -- Looking for gattlib.h
+[5.515s] -- Looking for gattlib.h - not found
+[5.515s] [0m-- Option: BUILD_GATT_SUPPORT: [0m
+[5.515s] -- Looking for zlib.h
+[5.613s] -- Looking for zlib.h - found
+[5.614s] [0m-- Option: BUILD_APPLICATIONS: ON[0m
+[5.662s] [0m-- CNMatrix option: DOWNLOAD_EIGEN: ON[0m
+[5.663s] [0m-- CNMatrix option: USE_EIGEN: ON[0m
+[5.663s] [0m-- CNMatrix option: USE_COLUMN_MAJOR_MATRICES: OFF[0m
+[5.663s] [0m-- CNMatrix option: USE_SINGLE_PRECISION: OFF[0m
+[5.679s] [0mFound system eigen[0m
+[5.682s] [0m-- CNMatrix option: USE_OPENBLAS: OFF[0m
+[5.687s] [0mCould not find cblas[0m
+[5.689s] [0mCould not find openblas[0m
+[5.692s] [0mCould not find lapacke[0m
+[5.694s] [0mSearching for 'cblas.h'; found at CBLAS_FULL_PATH-NOTFOUND[0m
+[5.694s] -- Looking for lapacke/lapacke.h
+[5.738s] -- Looking for lapacke/lapacke.h - not found
+[5.738s] [0mUsing eigen backend[0m
+[6.269s] -- Found Python: /usr/bin/python3 (found suitable version "3.12.3", minimum required is "3.8") found components: Interpreter Development Development.Module Development.Embed 
+[6.286s] [33mCMake Warning at libs/cnkalman/CMakeLists.txt:27 (find_package):
+[6.286s]   By not providing "Findsciplot.cmake" in CMAKE_MODULE_PATH this project has
+[6.286s]   asked CMake to find a package configuration file provided by "sciplot", but
+[6.286s]   CMake did not find one.
+[6.286s] 
+[6.286s]   Could not find a package configuration file provided by "sciplot"
+[6.286s]   (requested version 0.3.1) with any of the following names:
+[6.286s] 
+[6.286s]     sciplotConfig.cmake
+[6.286s]     sciplot-config.cmake
+[6.286s] 
+[6.286s]   Add the installation prefix of "sciplot" to CMAKE_PREFIX_PATH or set
+[6.286s]   "sciplot_DIR" to a directory containing one of the above files.  If
+[6.286s]   "sciplot" provides a separate development package or SDK, be sure it has
+[6.286s]   been installed.
+[6.287s] 
+[6.287s] [0m
+[6.287s] [0mCould not find sciplot[0m
+[6.378s] -- Looking for X11/Xlib.h
+[6.474s] -- Looking for X11/Xlib.h - found
+[6.482s] [0mCould not find cblas[0m
+[6.485s] [0mCould not find openblas[0m
+[6.488s] [0mCould not find lapacke[0m
+[6.490s] [0mSearching for 'cblas.h'; found at CBLAS_FULL_PATH-NOTFOUND[0m
+[6.490s] [0mUsing eigen backend[0m
+[6.491s] -- Looking for fopencookie
+[6.589s] -- Looking for fopencookie - found
+[6.589s] [0mUsing provided /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/src/./generated/common_math.gen.h[0m
+[6.589s] [0mUsing provided /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/src/./generated/kalman_kinematics.gen.h[0m
+[6.589s] [0mUsing provided /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/src/./generated/lighthouse_model.gen.h[0m
+[6.590s] [0mUsing provided /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/src/./generated/imu_model.gen.h[0m
+[6.618s] -- Looking for libusb.h
+[6.669s] -- Looking for libusb.h - not found
+[6.669s] -- Looking for libusb-1.0/libusb.h
+[6.774s] -- Looking for libusb-1.0/libusb.h - found
+[6.774s] -- Looking for libusb/libusb.h
+[6.822s] -- Looking for libusb/libusb.h - not found
+[6.822s] [0mUsing versioned libusb dir[0m
+[6.828s] [0m-- Option: ENABLE_driver_dummy: ON[0m
+[6.828s] [0m-- Option: ENABLE_driver_vive: ON[0m
+[6.828s] [0m-- Option: ENABLE_driver_simulator: ON[0m
+[6.829s] [0m-- Option: ENABLE_driver_playback: ON[0m
+[6.829s] [0m-- Option: ENABLE_disambiguator_statebased: ON[0m
+[6.829s] [0m-- Option: ENABLE_poser_dummy: ON[0m
+[6.829s] [0m-- Option: ENABLE_poser_mpfit: ON[0m
+[6.829s] [0m-- Option: ENABLE_poser_kalman_only: ON[0m
+[6.829s] [0m-- Option: ENABLE_poser_barycentric_svd: ON[0m
+[6.829s] [0m-- Option: ENABLE_driver_global_scene_solver: ON[0m
+[6.829s] [0m-- Option: ENABLE_driver_udp: ON[0m
+[6.829s] [0m-- Option: ENABLE_driver_usbmon: ON[0m
+[6.850s] [0m-- Option: ENABLE_survive-cli: ON[0m
+[6.850s] [0m-- Option: ENABLE_api_example: ON[0m
+[6.850s] [0m-- Option: ENABLE_sensors-readout: ON[0m
+[6.850s] [0m-- Option: ENABLE_survive-solver: ON[0m
+[6.850s] [0m-- Option: ENABLE_survive-buttons: ON[0m
+[6.855s] -- Configuring done (2.0s)
+[6.885s] -- Generating done (0.0s)
+[6.887s] -- Build files have been written to: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build
+[6.920s] [ 50%] [34m[1mPerforming build step for 'libsurvive'[0m
+[6.976s] [  1%] [32mBuilding CXX object libs/cnmatrix/src/CMakeFiles/cnmatrix.dir/eigen/svd.cpp.o[0m
+[6.977s] [  2%] [32mBuilding CXX object libs/cnmatrix/src/CMakeFiles/cnmatrix.dir/eigen/gemm.cpp.o[0m
+[6.977s] [  3%] [32mBuilding C object redist/CMakeFiles/CNGFX.dir/CNFG3D.c.o[0m
+[6.979s] [  4%] [32mBuilding C object libs/cnmatrix/src/CMakeFiles/cnmatrix.dir/cn_matrix.c.o[0m
+[6.979s] [  5%] [32mBuilding C object redist/CMakeFiles/CNGFX.dir/CNFGFunctions.c.o[0m
+[6.980s] [  6%] [32mBuilding CXX object libs/cnmatrix/src/CMakeFiles/cnmatrix.dir/eigen/core.cpp.o[0m
+[6.980s] [  7%] [32mBuilding C object redist/CMakeFiles/CNGFX.dir/CNFGXDriver.c.o[0m
+[7.123s] [  9%] [32m[1mLinking C static library libCNGFX.a[0m
+[7.231s] [  9%] Built target CNGFX
+[14.808s] [ 10%] [32m[1mLinking CXX static library libcnmatrix.a[0m
+[14.871s] [ 10%] Built target cnmatrix
+[14.896s] [ 11%] [32mBuilding C object redist/CMakeFiles/mpfit.dir/mpfit/mpfit.c.o[0m
+[14.897s] [ 12%] [32mBuilding C object libs/cnkalman/src/CMakeFiles/cnkalman.dir/kalman.c.o[0m
+[14.897s] [ 13%] [32mBuilding C object libs/cnkalman/src/CMakeFiles/cnkalman.dir/iekf.c.o[0m
+[14.900s] [ 14%] [32mBuilding CXX object libs/cnkalman/src/CMakeFiles/cnkalman.dir/model.cc.o[0m
+[14.902s] [ 15%] [32mBuilding C object libs/cnkalman/src/CMakeFiles/cnkalman.dir/numerical_diff.c.o[0m
+[14.903s] [ 17%] [32mBuilding CXX object libs/cnkalman/src/CMakeFiles/cnkalman.dir/ModelPlot.cc.o[0m
+[15.339s] [ 18%] [32m[1mLinking CXX static library libcnkalman.a[0m
+[15.406s] [ 18%] Built target cnkalman
+[15.699s] [ 19%] [32m[1mLinking C static library libmpfit.a[0m
+[15.757s] [ 19%] Built target mpfit
+[15.788s] [ 20%] [32mBuilding C object src/CMakeFiles/survive.dir/ootx_decoder.c.o[0m
+[15.791s] [ 22%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_disambiguator.c.o[0m
+[15.791s] [ 22%] [32mBuilding C object src/CMakeFiles/survive.dir/poser.c.o[0m
+[15.791s] [ 23%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_buildinfo.c.o[0m
+[15.792s] [ 25%] [32mBuilding C object src/CMakeFiles/survive.dir/poser_general_optimizer.c.o[0m
+[15.792s] [ 26%] [32mBuilding C object src/CMakeFiles/survive.dir/survive.c.o[0m
+[15.793s] [ 28%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_kalman_tracker.c.o[0m
+[15.793s] [ 28%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_plugins.c.o[0m
+[15.794s] [ 30%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_config.c.o[0m
+[15.794s] [ 31%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_recording.c.o[0m
+[15.794s] [ 32%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_sensor_activations.c.o[0m
+[15.794s] [ 34%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_default_devices.c.o[0m
+[15.795s] [ 34%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_api.c.o[0m
+[15.795s] [ 35%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_kalman_lighthouses.c.o[0m
+[15.795s] [ 36%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_driverman.c.o[0m
+[15.795s] [ 38%] [32mBuilding C object src/CMakeFiles/survive.dir/barycentric_svd/barycentric_svd.c.o[0m
+[15.796s] [ 38%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_reproject_gen2.c.o[0m
+[15.796s] [ 40%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_optimizer.c.o[0m
+[15.796s] [ 40%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_reproject.c.o[0m
+[15.797s] [ 42%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_process_gen2.c.o[0m
+[15.804s] [ 43%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_process_gen1.c.o[0m
+[15.804s] [ 44%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_process.c.o[0m
+[15.878s] [ 45%] [32mBuilding C object src/CMakeFiles/survive.dir/lfsr.c.o[0m
+[15.907s] [ 46%] [32mBuilding C object src/CMakeFiles/survive.dir/lfsr_lh2.c.o[0m
+[15.970s] [01m[K/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/src/survive_optimizer.c:1844:98:[m[K [01;35m[Kwarning: [m[Kargument 4 of type ‘[01m[Kconst double *[m[K’ declared as a pointer [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Warray-parameter=-Warray-parameter=]8;;[m[K]
+[15.970s]  1844 | void survive_optimizer_set_cam_up_vector(survive_optimizer *ctx, int i, FLT variance, [01;35m[Kconst FLT *up[m[K) {
+[15.970s]       |                                                                                       [01;35m[K~~~~~~~~~~~^~[m[K
+[15.970s] In file included from [01m[K/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/src/survive_optimizer.c:3[m[K:
+[15.970s] [01m[K/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/include/libsurvive/survive_optimizer.h:278:132:[m[K [01;36m[Knote: [m[Kpreviously declared as an array ‘[01m[Kconst double[3][m[K’
+[15.970s]   278 |                                                                                                                 [01;36m[Kconst LinmathVec3d up[m[K);
+[15.970s]       |                                                                                                                 [01;36m[K~~~~~~~~~~~~~~~~~~~^~[m[K
+[15.970s] [01m[K/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/src/survive_optimizer.c:1859:98:[m[K [01;35m[Kwarning: [m[Kargument 4 of type ‘[01m[Kconst double *[m[K’ declared as a pointer [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Warray-parameter=-Warray-parameter=]8;;[m[K]
+[15.970s]  1859 | void survive_optimizer_set_obj_up_vector(survive_optimizer *ctx, int i, FLT variance, [01;35m[Kconst FLT *up[m[K) {
+[15.970s]       |                                                                                       [01;35m[K~~~~~~~~~~~^~[m[K
+[15.970s] [01m[K/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/include/libsurvive/survive_optimizer.h:280:132:[m[K [01;36m[Knote: [m[Kpreviously declared as an array ‘[01m[Kconst double[3][m[K’
+[15.970s]   280 |                                                                                                                 [01;36m[Kconst LinmathVec3d up[m[K);
+[15.971s]       |                                                                                                                 [01;36m[K~~~~~~~~~~~~~~~~~~~^~[m[K
+[15.974s] [ 47%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_str.c.o[0m
+[15.985s] [ 48%] [32mBuilding C object src/CMakeFiles/survive.dir/test_cases/str.c.o[0m
+[15.994s] [ 50%] [32mBuilding C object src/CMakeFiles/survive.dir/survive_async_optimizer.c.o[0m
+[15.995s] [ 51%] [32mBuilding C object src/CMakeFiles/survive.dir/__/redist/linmath.c.o[0m
+[16.000s] [ 52%] [32mBuilding C object src/CMakeFiles/survive.dir/__/redist/puff.c.o[0m
+[16.075s] [ 53%] [32mBuilding C object src/CMakeFiles/survive.dir/__/redist/symbol_enumerator.c.o[0m
+[16.078s] [ 54%] [32mBuilding C object src/CMakeFiles/survive.dir/__/redist/jsmn.c.o[0m
+[16.081s] [ 55%] [32mBuilding C object src/CMakeFiles/survive.dir/__/redist/json_helpers.c.o[0m
+[16.090s] [ 56%] [32mBuilding C object src/CMakeFiles/survive.dir/__/redist/crc32.c.o[0m
+[20.611s] [ 57%] [32m[1mLinking CXX shared library ../libsurvive.so[0m
+[20.706s] [ 57%] Built target survive
+[20.731s] [ 62%] [32mBuilding C object src/CMakeFiles/driver_udp.dir/driver_udp.c.o[0m
+[20.731s] [ 62%] [32mBuilding C object src/CMakeFiles/driver_simulator.dir/driver_simulator.c.o[0m
+[20.731s] [ 62%] [32mBuilding C object src/CMakeFiles/poser_dummy.dir/poser_dummy.c.o[0m
+[20.731s] [ 62%] [32mBuilding C object src/CMakeFiles/poser_kalman_only.dir/poser_kalman_only.c.o[0m
+[20.733s] [ 63%] [32mBuilding C object src/CMakeFiles/driver_dummy.dir/driver_dummy.c.o[0m
+[20.734s] [ 64%] [32mBuilding C object src/CMakeFiles/driver_global_scene_solver.dir/driver_global_scene_solver.c.o[0m
+[20.736s] [ 65%] [32mBuilding C object src/CMakeFiles/driver_playback.dir/driver_playback.c.o[0m
+[20.736s] [ 67%] [32mBuilding C object src/CMakeFiles/disambiguator_statebased.dir/disambiguator_statebased.c.o[0m
+[20.745s] [ 71%] [32mBuilding C object src/CMakeFiles/poser_barycentric_svd.dir/barycentric_svd/barycentric_svd.c.o[0m
+[20.745s] [ 71%] [32mBuilding C object src/CMakeFiles/poser_mpfit.dir/poser_mpfit.c.o[0m
+[20.745s] [ 71%] [32mBuilding C object src/CMakeFiles/driver_vive.dir/driver_vive.c.o[0m
+[20.745s] [ 71%] [32mBuilding C object src/CMakeFiles/poser_barycentric_svd.dir/poser_barycentric_svd.c.o[0m
+[20.784s] [ 72%] [32m[1mLinking CXX shared library ../plugins/poser_dummy.so[0m
+[20.803s] [ 73%] [32m[1mLinking CXX shared library ../plugins/poser_kalman_only.so[0m
+[20.829s] [ 73%] Built target poser_dummy
+[20.830s] [ 75%] [32m[1mLinking CXX shared library ../plugins/driver_dummy.so[0m
+[20.859s] [ 75%] Built target poser_kalman_only
+[20.873s] [ 76%] [32m[1mLinking CXX shared library ../plugins/driver_udp.so[0m
+[20.883s] [ 76%] Built target driver_dummy
+[20.939s] [ 77%] [32m[1mLinking CXX shared library ../plugins/driver_global_scene_solver.so[0m
+[20.940s] [ 77%] Built target driver_udp
+[21.001s] [ 78%] [32m[1mLinking CXX shared library ../plugins/driver_playback.so[0m
+[21.001s] [ 78%] Built target driver_global_scene_solver
+[21.049s] [ 78%] Built target driver_playback
+[21.134s] [ 79%] [32m[1mLinking CXX shared library ../plugins/driver_simulator.so[0m
+[21.151s] [ 80%] [32m[1mLinking CXX shared library ../plugins/disambiguator_statebased.so[0m
+[21.168s] [ 81%] [32m[1mLinking CXX shared library ../plugins/poser_barycentric_svd.so[0m
+[21.200s] [ 81%] Built target disambiguator_statebased
+[21.200s] [ 81%] Built target driver_simulator
+[21.231s] [ 82%] [32mBuilding C object tools/visualize_mpfit/CMakeFiles/visualize_mpfit.dir/visualize_mpfit.c.o[0m
+[21.238s] [ 82%] Built target poser_barycentric_svd
+[21.323s] [ 84%] [32m[1mLinking CXX executable visualize_mpfit[0m
+[21.393s] [ 84%] Built target visualize_mpfit
+[21.401s] [ 85%] [32m[1mLinking CXX shared library ../plugins/poser_mpfit.so[0m
+[21.457s] [ 85%] Built target poser_mpfit
+[22.076s] [ 86%] [32m[1mLinking CXX shared library ../plugins/driver_vive.so[0m
+[22.127s] [ 86%] Built target driver_vive
+[22.154s] [ 87%] [32mBuilding C object src/CMakeFiles/driver_usbmon.dir/driver_usbmon.c.o[0m
+[22.485s] [ 88%] [32m[1mLinking CXX shared library ../plugins/driver_usbmon.so[0m
+[22.528s] [ 88%] Built target driver_usbmon
+[22.551s] [ 89%] [32mBuilding C object CMakeFiles/sensors-readout.dir/sensors-readout.c.o[0m
+[22.554s] [ 90%] [32mBuilding C object CMakeFiles/api_example.dir/api_example.c.o[0m
+[22.559s] [ 93%] [32mBuilding C object CMakeFiles/survive-cli.dir/survive-cli.c.o[0m
+[22.559s] [ 93%] [32mBuilding C object CMakeFiles/survive-buttons.dir/survive-buttons.c.o[0m
+[22.559s] [ 94%] [32mBuilding C object CMakeFiles/survive-solver.dir/survive-solver.c.o[0m
+[22.610s] [ 95%] [32m[1mLinking CXX executable survive-cli[0m
+[22.615s] [ 96%] [32m[1mLinking CXX executable api_example[0m
+[22.655s] [ 97%] [32m[1mLinking CXX executable survive-buttons[0m
+[22.655s] [ 98%] [32m[1mLinking CXX executable survive-solver[0m
+[22.678s] [ 98%] Built target survive-cli
+[22.681s] [ 98%] Built target api_example
+[22.721s] [ 98%] Built target survive-buttons
+[22.724s] [ 98%] Built target survive-solver
+[22.746s] [100%] [32m[1mLinking CXX executable sensors-readout[0m
+[22.806s] [100%] Built target sensors-readout
+[22.839s] [ 58%] [34m[1mPerforming install step for 'libsurvive'[0m
+[22.891s] [  4%] Built target CNGFX
+[22.896s] [ 10%] Built target cnmatrix
+[22.921s] [ 12%] Built target mpfit
+[22.930s] [ 19%] Built target cnkalman
+[22.968s] [ 57%] Built target survive
+[22.995s] [ 67%] Built target driver_simulator
+[22.995s] [ 67%] Built target driver_vive
+[22.995s] [ 67%] Built target driver_global_scene_solver
+[22.995s] [ 67%] Built target driver_playback
+[22.995s] [ 69%] Built target driver_udp
+[22.997s] [ 71%] Built target driver_dummy
+[22.998s] [ 73%] Built target poser_mpfit
+[22.998s] [ 76%] Built target poser_dummy
+[23.002s] [ 78%] Built target poser_kalman_only
+[23.004s] [ 81%] Built target poser_barycentric_svd
+[23.007s] [ 84%] Built target disambiguator_statebased
+[23.020s] [ 86%] Built target visualize_mpfit
+[23.021s] [ 88%] Built target driver_usbmon
+[23.045s] [ 95%] Built target sensors-readout
+[23.045s] [ 95%] Built target survive-buttons
+[23.046s] [ 95%] Built target survive-cli
+[23.050s] [ 97%] Built target api_example
+[23.050s] [100%] Built target survive-solver
+[23.072s] [36mInstall the project...[0m
+[23.080s] -- Install configuration: "Release"
+[23.080s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/bin/survive-cli
+[23.080s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/bin/survive-cli" to ""
+[23.080s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/bin/api_example
+[23.080s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/bin/api_example" to ""
+[23.080s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/bin/sensors-readout
+[23.081s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/bin/sensors-readout" to ""
+[23.081s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/bin/survive-solver
+[23.081s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/bin/survive-solver" to ""
+[23.081s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/bin/survive-buttons
+[23.081s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/bin/survive-buttons" to ""
+[23.081s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/bin/survive-websocketd
+[23.081s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive
+[23.081s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/survive_types.h
+[23.081s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/survive_reproject_gen2.h
+[23.081s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/survive_optimizer.h
+[23.082s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/poser.h
+[23.082s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/survive_api.h
+[23.082s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/survive.h
+[23.082s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/survive_reproject.h
+[23.082s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/survive_hooks.h
+[23.082s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/CNFG3D.h
+[23.082s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/CNFGFunctions.h
+[23.082s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/CNFGRasterizer.h
+[23.082s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/crc32.h
+[23.082s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/dclapack.h
+[23.082s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/dclhelpers.h
+[23.083s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/dirent.windows.h
+[23.083s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/glutil.h
+[23.083s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/hidapi.h
+[23.083s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/jsmn.h
+[23.083s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/json_helpers.h
+[23.083s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/linmath.h
+[23.083s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/os_generic.h
+[23.083s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/os_generic.unix.h
+[23.083s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/os_generic.windows.h
+[23.083s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/puff.h
+[23.083s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/symbol_enumerator.h
+[23.083s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/libsurvive/redist/variance.h
+[23.084s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/pkgconfig/survive.pc
+[23.084s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/cnmatrix
+[23.084s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/cnmatrix/cn_flt.h
+[23.084s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/cnmatrix/cn_matrix.hpp
+[23.084s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/cnmatrix/cn_matrix.eigen.h
+[23.084s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/cnmatrix/cn_matrix.blas.h
+[23.084s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/cnmatrix/cn_matrix.h
+[23.084s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/pkgconfig/cnmatrix.pc
+[23.084s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libcnmatrix.a
+[23.084s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/cnkalman
+[23.084s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/cnkalman/kalman.h
+[23.084s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/cnkalman/model.h
+[23.084s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/cnkalman/numerical_diff.h
+[23.085s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/cnkalman/ModelPlot.h
+[23.085s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/include/cnkalman/generated_header.h
+[23.085s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/pkgconfig/cnkalman.pc
+[23.085s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libcnkalman.a
+[23.085s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libmpfit.a
+[23.085s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_dummy.so
+[23.085s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_dummy.so" to "$ORIGIN/../..:$ORIGIN"
+[23.085s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_vive.so
+[23.085s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_vive.so" to "$ORIGIN/../..:$ORIGIN"
+[23.085s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_simulator.so
+[23.086s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_simulator.so" to "$ORIGIN/../..:$ORIGIN"
+[23.086s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_playback.so
+[23.086s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_playback.so" to "$ORIGIN/../..:$ORIGIN"
+[23.086s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/disambiguator_statebased.so
+[23.086s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/disambiguator_statebased.so" to "$ORIGIN/../..:$ORIGIN"
+[23.086s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/poser_dummy.so
+[23.086s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/poser_dummy.so" to "$ORIGIN/../..:$ORIGIN"
+[23.086s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/poser_mpfit.so
+[23.086s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/poser_mpfit.so" to "$ORIGIN/../..:$ORIGIN"
+[23.086s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/poser_kalman_only.so
+[23.086s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/poser_kalman_only.so" to "$ORIGIN/../..:$ORIGIN"
+[23.087s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/poser_barycentric_svd.so
+[23.087s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/poser_barycentric_svd.so" to "$ORIGIN/../..:$ORIGIN"
+[23.087s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_global_scene_solver.so
+[23.087s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_global_scene_solver.so" to "$ORIGIN/../..:$ORIGIN"
+[23.087s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_udp.so
+[23.087s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_udp.so" to "$ORIGIN/../..:$ORIGIN"
+[23.087s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_usbmon.so
+[23.087s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_usbmon.so" to "$ORIGIN/../..:$ORIGIN"
+[23.087s] -- Up-to-date: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_dummy.so
+[23.087s] -- Up-to-date: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_vive.so
+[23.087s] -- Up-to-date: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_simulator.so
+[23.087s] -- Up-to-date: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_playback.so
+[23.088s] -- Up-to-date: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/disambiguator_statebased.so
+[23.088s] -- Up-to-date: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/poser_dummy.so
+[23.088s] -- Up-to-date: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/poser_mpfit.so
+[23.088s] -- Up-to-date: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/poser_kalman_only.so
+[23.088s] -- Up-to-date: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/poser_barycentric_svd.so
+[23.088s] -- Up-to-date: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_global_scene_solver.so
+[23.088s] -- Up-to-date: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_udp.so
+[23.088s] -- Up-to-date: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive/plugins/driver_usbmon.so
+[23.088s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive.so.0.3
+[23.088s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive.so.0
+[23.088s] -- Installing: /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install/lib/libsurvive.so
+[23.113s] [ 66%] [34m[1mCompleted 'libsurvive'[0m
+[23.148s] [ 66%] Built target libsurvive
+[23.178s] [ 75%] [32mBuilding CXX object CMakeFiles/libsurvive_ros2_component.dir/src/component.cpp.o[0m
+[27.229s] [ 83%] [32m[1mLinking CXX shared library liblibsurvive_ros2_component.so[0m
+[27.768s] [ 83%] Built target libsurvive_ros2_component
+[27.798s] [ 91%] [32mBuilding CXX object CMakeFiles/libsurvive_ros2_node.dir/src/node.cpp.o[0m
+[29.539s] [100%] [32m[1mLinking CXX executable libsurvive_ros2_node[0m
+[29.983s] [100%] Built target libsurvive_ros2_node
+[29.994s] Invoked command in '/home/jongwon/vive_ws/build/libsurvive_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy:/home/jongwon/ros2_jazzy/install/rqt_bag_plugins:/home/jongwon/ros2_jazzy/install/launch_testing_examples:/home/jongwon/ros2_jazzy/install/ros2bag:/home/jongwon/ros2_jazzy/install/rqt_bag:/home/jongwon/ros2_jazzy/install/rosbag2_examples_py:/home/jongwon/ros2_jazzy/install/tracetools_test:/home/jongwon/ros2_jazzy/install/tracetools_launch:/home/jongwon/ros2_jazzy/install/topic_monitor:/home/jongwon/ros2_jazzy/install/tf2_tools:/home/jongwon/ros2_jazzy/install/examples_tf2_py:/home/jongwon/ros2_jazzy/install/tf2_ros_py:/home/jongwon/ros2_jazzy/install/examples_rclpy_pointcloud_publisher:/home/jongwon/ros2_jazzy/install/sensor_msgs_py:/home/jongwon/ros2_jazzy/install/quality_of_service_demo_py:/home/jongwon/ros2_jazzy/install/camera_info_manager_py:/home/jongwon/ros2_jazzy/install/rqt_plot:/home/jongwon/ros2_jazzy/install/ros2doctor:/home/jongwon/ros2_jazzy/install/lifecycle_py:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_subscriber:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_service:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_publisher:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_client:/home/jongwon/ros2_jazzy/install/examples_rclpy_executors:/home/jongwon/ros2_jazzy/install/demo_nodes_py:/home/jongwon/ros2_jazzy/install/rqt:/home/jongwon/ros2_jazzy/install/ros2component:/home/jongwon/ros2_jazzy/install/sros2:/home/jongwon/ros2_jazzy/install/rqt_topic:/home/jongwon/ros2_jazzy/install/rqt_srv:/home/jongwon/ros2_jazzy/install/rqt_shell:/home/jongwon/ros2_jazzy/install/rqt_service_caller:/home/jongwon/ros2_jazzy/install/rqt_reconfigure:/home/jongwon/ros2_jazzy/install/rqt_py_console:/home/jongwon/ros2_jazzy/install/rqt_publisher:/home/jongwon/ros2_jazzy/install/rqt_action:/home/jongwon/ros2_jazzy/install/rqt_msg:/home/jongwon/ros2_jazzy/install/rqt_console:/home/jongwon/ros2_jazzy/install/rqt_graph:/home/jongwon/ros2_jazzy/install/rqt_gui_py:/home/jongwon/ros2_jazzy/install/rqt_gui:/home/jongwon/ros2_jazzy/install/ros2trace:/home/jongwon/ros2_jazzy/install/ros2param:/home/jongwon/ros2_jazzy/install/ros2lifecycle:/home/jongwon/ros2_jazzy/install/ros2service:/home/jongwon/ros2_jazzy/install/ros2topic:/home/jongwon/ros2_jazzy/install/ros2test:/home/jongwon/ros2_jazzy/install/ros2run:/home/jongwon/ros2_jazzy/install/ros2plugin:/home/jongwon/ros2_jazzy/install/ros2launch:/home/jongwon/ros2_jazzy/install/ros2pkg:/home/jongwon/ros2_jazzy/install/ros2node:/home/jongwon/ros2_jazzy/install/ros2multicast:/home/jongwon/ros2_jazzy/install/ros2interface:/home/jongwon/ros2_jazzy/install/ros2action:/home/jongwon/ros2_jazzy/install/ros2cli:/home/jongwon/ros2_jazzy/install/launch_testing_ros:/home/jongwon/ros2_jazzy/install/launch_ros:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_action_server:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_action_client:/home/jongwon/ros2_jazzy/install/examples_rclpy_guard_conditions:/home/jongwon/ros2_jazzy/install/action_tutorials_py:/home/jongwon/ros2_jazzy/install/ament_uncrustify:/home/jongwon/ros2_jazzy/install/tracetools_trace:/home/jongwon/ros2_jazzy/install/tracetools_read:/home/jongwon/ros2_jazzy/install/test_tracetools_launch:/home/jongwon/ros2_jazzy/install/test_ros2trace:/home/jongwon/ros2_jazzy/install/test_launch_ros:/home/jongwon/ros2_jazzy/install/rpyutils:/home/jongwon/ros2_jazzy/install/rosidl_runtime_py:/home/jongwon/ros2_jazzy/install/rosidl_pycommon:/home/jongwon/ros2_jazzy/install/rosidl_cli:/home/jongwon/ros2_jazzy/install/launch_pytest:/home/jongwon/ros2_jazzy/install/launch_testing:/home/jongwon/ros2_jazzy/install/launch_yaml:/home/jongwon/ros2_jazzy/install/launch_xml:/home/jongwon/ros2_jazzy/install/launch:/home/jongwon/ros2_jazzy/install/osrf_pycommon:/home/jongwon/ros2_jazzy/install/domain_coordinator:/home/jongwon/ros2_jazzy/install/ament_xmllint:/home/jongwon/ros2_jazzy/install/ament_pyflakes:/home/jongwon/ros2_jazzy/install/ament_pycodestyle:/home/jongwon/ros2_jazzy/install/ament_pep257:/home/jongwon/ros2_jazzy/install/ament_pclint:/home/jongwon/ros2_jazzy/install/ament_package:/home/jongwon/ros2_jazzy/install/ament_mypy:/home/jongwon/ros2_jazzy/install/ament_lint_cmake:/home/jongwon/ros2_jazzy/install/ament_flake8:/home/jongwon/ros2_jazzy/install/ament_copyright:/home/jongwon/ros2_jazzy/install/ament_lint:/home/jongwon/ros2_jazzy/install/ament_index_python:/home/jongwon/ros2_jazzy/install/ament_cpplint:/home/jongwon/ros2_jazzy/install/ament_cppcheck:/home/jongwon/ros2_jazzy/install/ament_clang_tidy:/home/jongwon/ros2_jazzy/install/ament_clang_format DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jongwon/vive_ws/build/libsurvive_ros2 -- -j22 -l22
+[30.003s] Invoking command in '/home/jongwon/vive_ws/build/libsurvive_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy:/home/jongwon/ros2_jazzy/install/rqt_bag_plugins:/home/jongwon/ros2_jazzy/install/launch_testing_examples:/home/jongwon/ros2_jazzy/install/ros2bag:/home/jongwon/ros2_jazzy/install/rqt_bag:/home/jongwon/ros2_jazzy/install/rosbag2_examples_py:/home/jongwon/ros2_jazzy/install/tracetools_test:/home/jongwon/ros2_jazzy/install/tracetools_launch:/home/jongwon/ros2_jazzy/install/topic_monitor:/home/jongwon/ros2_jazzy/install/tf2_tools:/home/jongwon/ros2_jazzy/install/examples_tf2_py:/home/jongwon/ros2_jazzy/install/tf2_ros_py:/home/jongwon/ros2_jazzy/install/examples_rclpy_pointcloud_publisher:/home/jongwon/ros2_jazzy/install/sensor_msgs_py:/home/jongwon/ros2_jazzy/install/quality_of_service_demo_py:/home/jongwon/ros2_jazzy/install/camera_info_manager_py:/home/jongwon/ros2_jazzy/install/rqt_plot:/home/jongwon/ros2_jazzy/install/ros2doctor:/home/jongwon/ros2_jazzy/install/lifecycle_py:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_subscriber:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_service:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_publisher:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_client:/home/jongwon/ros2_jazzy/install/examples_rclpy_executors:/home/jongwon/ros2_jazzy/install/demo_nodes_py:/home/jongwon/ros2_jazzy/install/rqt:/home/jongwon/ros2_jazzy/install/ros2component:/home/jongwon/ros2_jazzy/install/sros2:/home/jongwon/ros2_jazzy/install/rqt_topic:/home/jongwon/ros2_jazzy/install/rqt_srv:/home/jongwon/ros2_jazzy/install/rqt_shell:/home/jongwon/ros2_jazzy/install/rqt_service_caller:/home/jongwon/ros2_jazzy/install/rqt_reconfigure:/home/jongwon/ros2_jazzy/install/rqt_py_console:/home/jongwon/ros2_jazzy/install/rqt_publisher:/home/jongwon/ros2_jazzy/install/rqt_action:/home/jongwon/ros2_jazzy/install/rqt_msg:/home/jongwon/ros2_jazzy/install/rqt_console:/home/jongwon/ros2_jazzy/install/rqt_graph:/home/jongwon/ros2_jazzy/install/rqt_gui_py:/home/jongwon/ros2_jazzy/install/rqt_gui:/home/jongwon/ros2_jazzy/install/ros2trace:/home/jongwon/ros2_jazzy/install/ros2param:/home/jongwon/ros2_jazzy/install/ros2lifecycle:/home/jongwon/ros2_jazzy/install/ros2service:/home/jongwon/ros2_jazzy/install/ros2topic:/home/jongwon/ros2_jazzy/install/ros2test:/home/jongwon/ros2_jazzy/install/ros2run:/home/jongwon/ros2_jazzy/install/ros2plugin:/home/jongwon/ros2_jazzy/install/ros2launch:/home/jongwon/ros2_jazzy/install/ros2pkg:/home/jongwon/ros2_jazzy/install/ros2node:/home/jongwon/ros2_jazzy/install/ros2multicast:/home/jongwon/ros2_jazzy/install/ros2interface:/home/jongwon/ros2_jazzy/install/ros2action:/home/jongwon/ros2_jazzy/install/ros2cli:/home/jongwon/ros2_jazzy/install/launch_testing_ros:/home/jongwon/ros2_jazzy/install/launch_ros:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_action_server:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_action_client:/home/jongwon/ros2_jazzy/install/examples_rclpy_guard_conditions:/home/jongwon/ros2_jazzy/install/action_tutorials_py:/home/jongwon/ros2_jazzy/install/ament_uncrustify:/home/jongwon/ros2_jazzy/install/tracetools_trace:/home/jongwon/ros2_jazzy/install/tracetools_read:/home/jongwon/ros2_jazzy/install/test_tracetools_launch:/home/jongwon/ros2_jazzy/install/test_ros2trace:/home/jongwon/ros2_jazzy/install/test_launch_ros:/home/jongwon/ros2_jazzy/install/rpyutils:/home/jongwon/ros2_jazzy/install/rosidl_runtime_py:/home/jongwon/ros2_jazzy/install/rosidl_pycommon:/home/jongwon/ros2_jazzy/install/rosidl_cli:/home/jongwon/ros2_jazzy/install/launch_pytest:/home/jongwon/ros2_jazzy/install/launch_testing:/home/jongwon/ros2_jazzy/install/launch_yaml:/home/jongwon/ros2_jazzy/install/launch_xml:/home/jongwon/ros2_jazzy/install/launch:/home/jongwon/ros2_jazzy/install/osrf_pycommon:/home/jongwon/ros2_jazzy/install/domain_coordinator:/home/jongwon/ros2_jazzy/install/ament_xmllint:/home/jongwon/ros2_jazzy/install/ament_pyflakes:/home/jongwon/ros2_jazzy/install/ament_pycodestyle:/home/jongwon/ros2_jazzy/install/ament_pep257:/home/jongwon/ros2_jazzy/install/ament_pclint:/home/jongwon/ros2_jazzy/install/ament_package:/home/jongwon/ros2_jazzy/install/ament_mypy:/home/jongwon/ros2_jazzy/install/ament_lint_cmake:/home/jongwon/ros2_jazzy/install/ament_flake8:/home/jongwon/ros2_jazzy/install/ament_copyright:/home/jongwon/ros2_jazzy/install/ament_lint:/home/jongwon/ros2_jazzy/install/ament_index_python:/home/jongwon/ros2_jazzy/install/ament_cpplint:/home/jongwon/ros2_jazzy/install/ament_cppcheck:/home/jongwon/ros2_jazzy/install/ament_clang_tidy:/home/jongwon/ros2_jazzy/install/ament_clang_format DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jongwon/vive_ws/build/libsurvive_ros2
+[30.013s] -- Install configuration: ""
+[30.013s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/environment/library_path.sh
+[30.013s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/environment/library_path.dsv
+[30.013s] -- Up-to-date: /home/jongwon/vive_ws/install/libsurvive_ros2
+[30.013s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include
+[30.013s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive
+[30.013s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/survive_types.h
+[30.014s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/survive_reproject_gen2.h
+[30.014s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist
+[30.014s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/dclhelpers.h
+[30.014s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/dirent.windows.h
+[30.014s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/CNFG3D.h
+[30.014s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/linmath.h
+[30.014s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/crc32.h
+[30.014s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/jsmn.h
+[30.014s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/os_generic.unix.h
+[30.014s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/variance.h
+[30.014s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/puff.h
+[30.014s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/dclapack.h
+[30.015s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/json_helpers.h
+[30.015s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/CNFGRasterizer.h
+[30.015s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/os_generic.h
+[30.015s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/os_generic.windows.h
+[30.015s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/symbol_enumerator.h
+[30.015s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/CNFGFunctions.h
+[30.015s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/hidapi.h
+[30.015s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/redist/glutil.h
+[30.015s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/survive_optimizer.h
+[30.015s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/poser.h
+[30.015s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/survive_api.h
+[30.015s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/survive.h
+[30.015s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/survive_reproject.h
+[30.015s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/libsurvive/survive_hooks.h
+[30.016s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/cnmatrix
+[30.016s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/cnmatrix/cn_flt.h
+[30.016s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/cnmatrix/cn_matrix.hpp
+[30.016s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/cnmatrix/cn_matrix.eigen.h
+[30.016s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/cnmatrix/cn_matrix.blas.h
+[30.016s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/cnmatrix/cn_matrix.h
+[30.016s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/cnkalman
+[30.016s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/cnkalman/kalman.h
+[30.016s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/cnkalman/model.h
+[30.016s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/cnkalman/numerical_diff.h
+[30.016s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/cnkalman/ModelPlot.h
+[30.016s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/include/cnkalman/generated_header.h
+[30.017s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/bin
+[30.017s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/bin/api_example
+[30.017s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/bin/survive-cli
+[30.017s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/bin/survive-websocketd
+[30.017s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/bin/sensors-readout
+[30.017s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/bin/survive-buttons
+[30.017s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/bin/survive-solver
+[30.017s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib
+[30.017s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/pkgconfig
+[30.017s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/pkgconfig/cnkalman.pc
+[30.017s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/pkgconfig/cnmatrix.pc
+[30.017s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/pkgconfig/survive.pc
+[30.018s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libcnkalman.a
+[30.018s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive
+[30.018s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive/plugins
+[30.018s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive/plugins/poser_dummy.so
+[30.018s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive/plugins/driver_udp.so
+[30.018s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive/plugins/poser_barycentric_svd.so
+[30.018s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive/plugins/disambiguator_statebased.so
+[30.018s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive/plugins/driver_playback.so
+[30.018s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive/plugins/driver_usbmon.so
+[30.018s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive/plugins/driver_vive.so
+[30.018s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive/plugins/driver_simulator.so
+[30.018s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive/plugins/driver_global_scene_solver.so
+[30.019s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive/plugins/poser_mpfit.so
+[30.019s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive/plugins/driver_dummy.so
+[30.019s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive/plugins/poser_kalman_only.so
+[30.019s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive.so
+[30.019s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libmpfit.a
+[30.019s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive.so.0
+[30.019s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libcnmatrix.a
+[30.019s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive.so.0.3
+[30.019s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/liblibsurvive_ros2_component.so
+[30.019s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/install/libsurvive_ros2/lib/liblibsurvive_ros2_component.so" to ""
+[30.020s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive_ros2/libsurvive_ros2_node
+[30.020s] -- Set non-toolchain portion of runtime path of "/home/jongwon/vive_ws/install/libsurvive_ros2/lib/libsurvive_ros2/libsurvive_ros2_node" to ""
+[30.020s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/config
+[30.020s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/config/config.json
+[30.020s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/launch
+[30.020s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/launch/libsurvive_ros2.launch.py
+[30.020s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/ament_index/resource_index/package_run_dependencies/libsurvive_ros2
+[30.020s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/ament_index/resource_index/parent_prefix_path/libsurvive_ros2
+[30.020s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/environment/ament_prefix_path.sh
+[30.020s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/environment/ament_prefix_path.dsv
+[30.020s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/environment/path.sh
+[30.021s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/environment/path.dsv
+[30.021s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/local_setup.bash
+[30.021s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/local_setup.sh
+[30.021s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/local_setup.zsh
+[30.021s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/local_setup.dsv
+[30.021s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/package.dsv
+[30.021s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/ament_index/resource_index/packages/libsurvive_ros2
+[30.022s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/ament_index/resource_index/rclcpp_components/libsurvive_ros2
+[30.022s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/cmake/ament_cmake_export_include_directories-extras.cmake
+[30.022s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/cmake/libsurvive_ros2Config.cmake
+[30.022s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/cmake/libsurvive_ros2Config-version.cmake
+[30.022s] -- Installing: /home/jongwon/vive_ws/install/libsurvive_ros2/share/libsurvive_ros2/package.xml
+[30.022s] Invoked command in '/home/jongwon/vive_ws/build/libsurvive_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy:/home/jongwon/ros2_jazzy/install/rqt_bag_plugins:/home/jongwon/ros2_jazzy/install/launch_testing_examples:/home/jongwon/ros2_jazzy/install/ros2bag:/home/jongwon/ros2_jazzy/install/rqt_bag:/home/jongwon/ros2_jazzy/install/rosbag2_examples_py:/home/jongwon/ros2_jazzy/install/tracetools_test:/home/jongwon/ros2_jazzy/install/tracetools_launch:/home/jongwon/ros2_jazzy/install/topic_monitor:/home/jongwon/ros2_jazzy/install/tf2_tools:/home/jongwon/ros2_jazzy/install/examples_tf2_py:/home/jongwon/ros2_jazzy/install/tf2_ros_py:/home/jongwon/ros2_jazzy/install/examples_rclpy_pointcloud_publisher:/home/jongwon/ros2_jazzy/install/sensor_msgs_py:/home/jongwon/ros2_jazzy/install/quality_of_service_demo_py:/home/jongwon/ros2_jazzy/install/camera_info_manager_py:/home/jongwon/ros2_jazzy/install/rqt_plot:/home/jongwon/ros2_jazzy/install/ros2doctor:/home/jongwon/ros2_jazzy/install/lifecycle_py:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_subscriber:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_service:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_publisher:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_client:/home/jongwon/ros2_jazzy/install/examples_rclpy_executors:/home/jongwon/ros2_jazzy/install/demo_nodes_py:/home/jongwon/ros2_jazzy/install/rqt:/home/jongwon/ros2_jazzy/install/ros2component:/home/jongwon/ros2_jazzy/install/sros2:/home/jongwon/ros2_jazzy/install/rqt_topic:/home/jongwon/ros2_jazzy/install/rqt_srv:/home/jongwon/ros2_jazzy/install/rqt_shell:/home/jongwon/ros2_jazzy/install/rqt_service_caller:/home/jongwon/ros2_jazzy/install/rqt_reconfigure:/home/jongwon/ros2_jazzy/install/rqt_py_console:/home/jongwon/ros2_jazzy/install/rqt_publisher:/home/jongwon/ros2_jazzy/install/rqt_action:/home/jongwon/ros2_jazzy/install/rqt_msg:/home/jongwon/ros2_jazzy/install/rqt_console:/home/jongwon/ros2_jazzy/install/rqt_graph:/home/jongwon/ros2_jazzy/install/rqt_gui_py:/home/jongwon/ros2_jazzy/install/rqt_gui:/home/jongwon/ros2_jazzy/install/ros2trace:/home/jongwon/ros2_jazzy/install/ros2param:/home/jongwon/ros2_jazzy/install/ros2lifecycle:/home/jongwon/ros2_jazzy/install/ros2service:/home/jongwon/ros2_jazzy/install/ros2topic:/home/jongwon/ros2_jazzy/install/ros2test:/home/jongwon/ros2_jazzy/install/ros2run:/home/jongwon/ros2_jazzy/install/ros2plugin:/home/jongwon/ros2_jazzy/install/ros2launch:/home/jongwon/ros2_jazzy/install/ros2pkg:/home/jongwon/ros2_jazzy/install/ros2node:/home/jongwon/ros2_jazzy/install/ros2multicast:/home/jongwon/ros2_jazzy/install/ros2interface:/home/jongwon/ros2_jazzy/install/ros2action:/home/jongwon/ros2_jazzy/install/ros2cli:/home/jongwon/ros2_jazzy/install/launch_testing_ros:/home/jongwon/ros2_jazzy/install/launch_ros:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_action_server:/home/jongwon/ros2_jazzy/install/examples_rclpy_minimal_action_client:/home/jongwon/ros2_jazzy/install/examples_rclpy_guard_conditions:/home/jongwon/ros2_jazzy/install/action_tutorials_py:/home/jongwon/ros2_jazzy/install/ament_uncrustify:/home/jongwon/ros2_jazzy/install/tracetools_trace:/home/jongwon/ros2_jazzy/install/tracetools_read:/home/jongwon/ros2_jazzy/install/test_tracetools_launch:/home/jongwon/ros2_jazzy/install/test_ros2trace:/home/jongwon/ros2_jazzy/install/test_launch_ros:/home/jongwon/ros2_jazzy/install/rpyutils:/home/jongwon/ros2_jazzy/install/rosidl_runtime_py:/home/jongwon/ros2_jazzy/install/rosidl_pycommon:/home/jongwon/ros2_jazzy/install/rosidl_cli:/home/jongwon/ros2_jazzy/install/launch_pytest:/home/jongwon/ros2_jazzy/install/launch_testing:/home/jongwon/ros2_jazzy/install/launch_yaml:/home/jongwon/ros2_jazzy/install/launch_xml:/home/jongwon/ros2_jazzy/install/launch:/home/jongwon/ros2_jazzy/install/osrf_pycommon:/home/jongwon/ros2_jazzy/install/domain_coordinator:/home/jongwon/ros2_jazzy/install/ament_xmllint:/home/jongwon/ros2_jazzy/install/ament_pyflakes:/home/jongwon/ros2_jazzy/install/ament_pycodestyle:/home/jongwon/ros2_jazzy/install/ament_pep257:/home/jongwon/ros2_jazzy/install/ament_pclint:/home/jongwon/ros2_jazzy/install/ament_package:/home/jongwon/ros2_jazzy/install/ament_mypy:/home/jongwon/ros2_jazzy/install/ament_lint_cmake:/home/jongwon/ros2_jazzy/install/ament_flake8:/home/jongwon/ros2_jazzy/install/ament_copyright:/home/jongwon/ros2_jazzy/install/ament_lint:/home/jongwon/ros2_jazzy/install/ament_index_python:/home/jongwon/ros2_jazzy/install/ament_cpplint:/home/jongwon/ros2_jazzy/install/ament_cppcheck:/home/jongwon/ros2_jazzy/install/ament_clang_tidy:/home/jongwon/ros2_jazzy/install/ament_clang_format DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jongwon/vive_ws/build/libsurvive_ros2

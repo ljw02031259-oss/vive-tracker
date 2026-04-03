@@ -1,0 +1,6 @@
+[01m[K/home/jongwon/vive_ws/src/vive_tracker_cpp/src/tracker_tf_listener.cpp:95:1:[m[K [01;31m[Kerror: [m[K‘[01m[Kros2[m[K’ does not name a type
+   95 | [01;31m[Kros2[m[K launch libsurvive_ros2 libsurvive_ros2.launch.py
+      | [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/tracker_tf_listener.dir/build.make:76: CMakeFiles/tracker_tf_listener.dir/src/tracker_tf_listener.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/tracker_tf_listener.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

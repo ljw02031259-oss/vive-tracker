@@ -1,0 +1,10 @@
+prefix=/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install
+exec_prefix=/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include/cnmatrix
+
+Name: libsurvive
+Description: Cnmatrix
+Version: 0
+Libs: -L${libdir} -lcnmatrix 
+Cflags: -I${includedir} -I${includedir}/redist

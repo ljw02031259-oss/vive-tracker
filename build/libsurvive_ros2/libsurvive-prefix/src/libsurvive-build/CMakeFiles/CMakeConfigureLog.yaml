@@ -1,0 +1,885 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake:233 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The system is: Linux - 6.17.0-19-generic - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/cc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/3.28.3/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/3.28.3/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-a3rfO4"
+      binary: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-a3rfO4"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-a3rfO4'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cde55/fast
+        gmake[3]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-a3rfO4'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_cde55.dir/build.make CMakeFiles/cmTC_cde55.dir/build
+        gmake[4]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-a3rfO4'
+        Building C object CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_cde55.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_cde55.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccTF13po.s
+        GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/lib/gcc/x86_64-linux-gnu/13/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        Compiler executable checksum: b220a7f1a1f69970d969d254ad9ec166
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_cde55.dir/'
+         as -v --64 -o CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.o /tmp/ccTF13po.s
+        GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_cde55
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cde55.dir/link.txt --verbose=1
+        /usr/bin/cc  -v CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.o -o cmTC_cde55 
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_cde55' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_cde55.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccoRGC0v.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_cde55 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_cde55' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_cde55.'
+        gmake[4]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-a3rfO4'
+        gmake[3]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-a3rfO4'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/lib/gcc/x86_64-linux-gnu/13/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/13/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/13/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/lib/gcc/x86_64-linux-gnu/13/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:159 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-a3rfO4']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cde55/fast]
+        ignore line: [gmake[3]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-a3rfO4']
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_cde55.dir/build.make CMakeFiles/cmTC_cde55.dir/build]
+        ignore line: [gmake[4]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-a3rfO4']
+        ignore line: [Building C object CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_cde55.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_cde55.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccTF13po.s]
+        ignore line: [GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/13/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: b220a7f1a1f69970d969d254ad9ec166]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_cde55.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.o /tmp/ccTF13po.s]
+        ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_cde55]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cde55.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/cc  -v CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.o -o cmTC_cde55 ]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_cde55' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_cde55.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccoRGC0v.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_cde55 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccoRGC0v.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_cde55] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
+          arg [CMakeFiles/cmTC_cde55.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13] ==> [/usr/lib/gcc/x86_64-linux-gnu/13]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> [/usr/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/13;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-GSARAb"
+      binary: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-GSARAb"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-GSARAb'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a3d41/fast
+        gmake[3]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-GSARAb'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a3d41.dir/build.make CMakeFiles/cmTC_a3d41.dir/build
+        gmake[4]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-GSARAb'
+        Building CXX object CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a3d41.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_a3d41.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cceCPlXa.s
+        GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/13"
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/include/c++/13
+         /usr/include/x86_64-linux-gnu/c++/13
+         /usr/include/c++/13/backward
+         /usr/lib/gcc/x86_64-linux-gnu/13/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        Compiler executable checksum: 7896445e4990772fdae9dc0659a99266
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a3d41.dir/'
+         as -v --64 -o CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.o /tmp/cceCPlXa.s
+        GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_a3d41
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a3d41.dir/link.txt --verbose=1
+        /usr/bin/c++  -v CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_a3d41 
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a3d41' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_a3d41.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cca1NPpB.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_a3d41 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a3d41' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_a3d41.'
+        gmake[4]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-GSARAb'
+        gmake[3]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-GSARAb'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/include/c++/13]
+          add: [/usr/include/x86_64-linux-gnu/c++/13]
+          add: [/usr/include/c++/13/backward]
+          add: [/usr/lib/gcc/x86_64-linux-gnu/13/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/include/c++/13] ==> [/usr/include/c++/13]
+        collapse include dir [/usr/include/x86_64-linux-gnu/c++/13] ==> [/usr/include/x86_64-linux-gnu/c++/13]
+        collapse include dir [/usr/include/c++/13/backward] ==> [/usr/include/c++/13/backward]
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/13/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/13/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/include/c++/13;/usr/include/x86_64-linux-gnu/c++/13;/usr/include/c++/13/backward;/usr/lib/gcc/x86_64-linux-gnu/13/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:159 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-GSARAb']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a3d41/fast]
+        ignore line: [gmake[3]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-GSARAb']
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_a3d41.dir/build.make CMakeFiles/cmTC_a3d41.dir/build]
+        ignore line: [gmake[4]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-GSARAb']
+        ignore line: [Building CXX object CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a3d41.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_a3d41.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cceCPlXa.s]
+        ignore line: [GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/13"]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/include/c++/13]
+        ignore line: [ /usr/include/x86_64-linux-gnu/c++/13]
+        ignore line: [ /usr/include/c++/13/backward]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/13/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 7896445e4990772fdae9dc0659a99266]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a3d41.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.o /tmp/cceCPlXa.s]
+        ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_a3d41]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a3d41.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/c++  -v CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_a3d41 ]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a3d41' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_a3d41.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cca1NPpB.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_a3d41 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cca1NPpB.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_a3d41] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
+          arg [CMakeFiles/cmTC_a3d41.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13] ==> [/usr/lib/gcc/x86_64-linux-gnu/13]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> [/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/13;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:90 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_GZVPRINTF"
+    directories:
+      source: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-DtH8jE"
+      binary: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-DtH8jE"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_GZVPRINTF"
+      cached: true
+      stdout: |
+        Change Dir: '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-DtH8jE'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_93d85/fast
+        gmake[3]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-DtH8jE'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_93d85.dir/build.make CMakeFiles/cmTC_93d85.dir/build
+        gmake[4]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-DtH8jE'
+        Building C object CMakeFiles/cmTC_93d85.dir/src.c.o
+        /usr/bin/cc -DHAVE_GZVPRINTF  -std=gnu11 -o CMakeFiles/cmTC_93d85.dir/src.c.o -c /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-DtH8jE/src.c
+        Linking C executable cmTC_93d85
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_93d85.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_93d85.dir/src.c.o -o cmTC_93d85  -lz 
+        gmake[4]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-DtH8jE'
+        gmake[3]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-DtH8jE'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "/usr/share/cmake-3.28/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "CMakeLists.txt:112 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-zDLqDU"
+      binary: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-zDLqDU"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-zDLqDU'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_81f75/fast
+        gmake[3]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-zDLqDU'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_81f75.dir/build.make CMakeFiles/cmTC_81f75.dir/build
+        gmake[4]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-zDLqDU'
+        Building C object CMakeFiles/cmTC_81f75.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu11 -o CMakeFiles/cmTC_81f75.dir/src.c.o -c /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-zDLqDU/src.c
+        Linking C executable cmTC_81f75
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_81f75.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_81f75.dir/src.c.o -o cmTC_81f75  -lz 
+        gmake[4]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-zDLqDU'
+        gmake[3]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-zDLqDU'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "CMakeLists.txt:114 (check_include_file)"
+    checks:
+      - "Looking for gattlib.h"
+    directories:
+      source: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-Fbl95r"
+      binary: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-Fbl95r"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_GATTLIB_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-Fbl95r'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1ec40/fast
+        gmake[3]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-Fbl95r'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_1ec40.dir/build.make CMakeFiles/cmTC_1ec40.dir/build
+        gmake[4]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-Fbl95r'
+        Building C object CMakeFiles/cmTC_1ec40.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -std=gnu11 -o CMakeFiles/cmTC_1ec40.dir/CheckIncludeFile.c.o -c /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-Fbl95r/CheckIncludeFile.c
+        /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-Fbl95r/CheckIncludeFile.c:1:10: fatal error: gattlib.h: No such file or directory
+            1 | #include <gattlib.h>
+              |          ^~~~~~~~~~~
+        compilation terminated.
+        gmake[4]: *** [CMakeFiles/cmTC_1ec40.dir/build.make:78: CMakeFiles/cmTC_1ec40.dir/CheckIncludeFile.c.o] Error 1
+        gmake[4]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-Fbl95r'
+        gmake[3]: *** [Makefile:127: cmTC_1ec40/fast] Error 2
+        gmake[3]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-Fbl95r'
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "CMakeLists.txt:118 (check_include_file)"
+    checks:
+      - "Looking for zlib.h"
+    directories:
+      source: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-T0RcoH"
+      binary: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-T0RcoH"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_ZLIB_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-T0RcoH'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_86a87/fast
+        gmake[3]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-T0RcoH'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_86a87.dir/build.make CMakeFiles/cmTC_86a87.dir/build
+        gmake[4]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-T0RcoH'
+        Building C object CMakeFiles/cmTC_86a87.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -std=gnu11 -o CMakeFiles/cmTC_86a87.dir/CheckIncludeFile.c.o -c /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-T0RcoH/CheckIncludeFile.c
+        Linking C executable cmTC_86a87
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_86a87.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_86a87.dir/CheckIncludeFile.c.o -o cmTC_86a87  -lz 
+        gmake[4]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-T0RcoH'
+        gmake[3]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-T0RcoH'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "libs/cnmatrix/src/CMakeLists.txt:44 (check_include_file)"
+    checks:
+      - "Looking for lapacke/lapacke.h"
+    directories:
+      source: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-o6bnBz"
+      binary: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-o6bnBz"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -fPIC -Wall -Wno-unused-variable -Wno-switch -Wno-parentheses -Wno-missing-braces -Werror=return-type -fvisibility=hidden -Werror=vla -fno-math-errno -Werror=pointer-arith -std=gnu99 -Werror=incompatible-pointer-types -Werror=implicit-function-declaration -Werror=missing-field-initializers  -fPIC -Wall -Wno-unused-variable -Wno-switch -Wno-parentheses -Wno-missing-braces -Werror=return-type -fvisibility=hidden -Werror=vla -fno-math-errno -Werror=missing-field-initializers -Werror=pointer-arith -std=gnu99 -Werror=incompatible-pointer-types -Werror=implicit-function-declaration "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -rdynamic -rdynamic"
+      CMAKE_MODULE_PATH: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive/libs/cnmatrix/cmake"
+    buildResult:
+      variable: "LAPACKE_FILE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-o6bnBz'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2a8ff/fast
+        gmake[3]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-o6bnBz'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2a8ff.dir/build.make CMakeFiles/cmTC_2a8ff.dir/build
+        gmake[4]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-o6bnBz'
+        Building C object CMakeFiles/cmTC_2a8ff.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIC -Wall -Wno-unused-variable -Wno-switch -Wno-parentheses -Wno-missing-braces -Werror=return-type -fvisibility=hidden -Werror=vla -fno-math-errno -Werror=pointer-arith -std=gnu99 -Werror=incompatible-pointer-types -Werror=implicit-function-declaration -Werror=missing-field-initializers  -fPIC -Wall -Wno-unused-variable -Wno-switch -Wno-parentheses -Wno-missing-braces -Werror=return-type -fvisibility=hidden -Werror=vla -fno-math-errno -Werror=missing-field-initializers -Werror=pointer-arith -std=gnu99 -Werror=incompatible-pointer-types -Werror=implicit-function-declaration   -std=gnu11 -o CMakeFiles/cmTC_2a8ff.dir/CheckIncludeFile.c.o -c /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-o6bnBz/CheckIncludeFile.c
+        /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-o6bnBz/CheckIncludeFile.c:1:10: fatal error: lapacke/lapacke.h: No such file or directory
+            1 | #include <lapacke/lapacke.h>
+              |          ^~~~~~~~~~~~~~~~~~~
+        compilation terminated.
+        gmake[4]: *** [CMakeFiles/cmTC_2a8ff.dir/build.make:78: CMakeFiles/cmTC_2a8ff.dir/CheckIncludeFile.c.o] Error 1
+        gmake[4]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-o6bnBz'
+        gmake[3]: *** [Makefile:127: cmTC_2a8ff/fast] Error 2
+        gmake[3]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-o6bnBz'
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "redist/CMakeLists.txt:4 (check_include_file)"
+    checks:
+      - "Looking for X11/Xlib.h"
+    directories:
+      source: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-A6Ohk8"
+      binary: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-A6Ohk8"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -fPIC -Wall -Wno-unused-variable -Wno-switch -Wno-parentheses -Wno-missing-braces -Werror=return-type -fvisibility=hidden -Werror=vla -fno-math-errno -Werror=pointer-arith -std=gnu99 -Werror=incompatible-pointer-types -Werror=implicit-function-declaration -Werror=missing-field-initializers "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -rdynamic"
+    buildResult:
+      variable: "HAVE_X11_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-A6Ohk8'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_dc978/fast
+        gmake[3]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-A6Ohk8'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_dc978.dir/build.make CMakeFiles/cmTC_dc978.dir/build
+        gmake[4]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-A6Ohk8'
+        Building C object CMakeFiles/cmTC_dc978.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIC -Wall -Wno-unused-variable -Wno-switch -Wno-parentheses -Wno-missing-braces -Werror=return-type -fvisibility=hidden -Werror=vla -fno-math-errno -Werror=pointer-arith -std=gnu99 -Werror=incompatible-pointer-types -Werror=implicit-function-declaration -Werror=missing-field-initializers   -std=gnu11 -o CMakeFiles/cmTC_dc978.dir/CheckIncludeFile.c.o -c /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-A6Ohk8/CheckIncludeFile.c
+        Linking C executable cmTC_dc978
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_dc978.dir/link.txt --verbose=1
+        /usr/bin/cc  -fPIC -Wall -Wno-unused-variable -Wno-switch -Wno-parentheses -Wno-missing-braces -Werror=return-type -fvisibility=hidden -Werror=vla -fno-math-errno -Werror=pointer-arith -std=gnu99 -Werror=incompatible-pointer-types -Werror=implicit-function-declaration -Werror=missing-field-initializers    -rdynamic  CMakeFiles/cmTC_dc978.dir/CheckIncludeFile.c.o -o cmTC_dc978  -lz 
+        gmake[4]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-A6Ohk8'
+        gmake[3]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-A6Ohk8'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "src/CMakeLists.txt:8 (check_symbol_exists)"
+    checks:
+      - "Looking for fopencookie"
+    directories:
+      source: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-fd1vnl"
+      binary: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-fd1vnl"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -fPIC -Wall -Wno-unused-variable -Wno-switch -Wno-parentheses -Wno-missing-braces -fvisibility=hidden -fno-math-errno -std=gnu99   "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -rdynamic"
+    buildResult:
+      variable: "HAVE_FOPENCOOKIE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-fd1vnl'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a0b8f/fast
+        gmake[3]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-fd1vnl'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a0b8f.dir/build.make CMakeFiles/cmTC_a0b8f.dir/build
+        gmake[4]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-fd1vnl'
+        Building C object CMakeFiles/cmTC_a0b8f.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIC -Wall -Wno-unused-variable -Wno-switch -Wno-parentheses -Wno-missing-braces -fvisibility=hidden -fno-math-errno -std=gnu99     -std=gnu11 -o CMakeFiles/cmTC_a0b8f.dir/CheckSymbolExists.c.o -c /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-fd1vnl/CheckSymbolExists.c
+        Linking C executable cmTC_a0b8f
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a0b8f.dir/link.txt --verbose=1
+        /usr/bin/cc  -fPIC -Wall -Wno-unused-variable -Wno-switch -Wno-parentheses -Wno-missing-braces -fvisibility=hidden -fno-math-errno -std=gnu99      -rdynamic  CMakeFiles/cmTC_a0b8f.dir/CheckSymbolExists.c.o -o cmTC_a0b8f  -lz 
+        gmake[4]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-fd1vnl'
+        gmake[3]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-fd1vnl'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "src/CMakeLists.txt:150 (check_include_file)"
+    checks:
+      - "Looking for libusb.h"
+    directories:
+      source: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-6UMTsA"
+      binary: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-6UMTsA"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -fPIC -Wall -Wno-unused-variable -Wno-switch -Wno-parentheses -Wno-missing-braces -Werror=return-type -fvisibility=hidden -Werror=vla -fno-math-errno -Werror=pointer-arith -std=gnu99 -Werror=incompatible-pointer-types -Werror=implicit-function-declaration -Werror=missing-field-initializers "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -rdynamic"
+    buildResult:
+      variable: "LIBUSB_NO_DIR"
+      cached: true
+      stdout: |
+        Change Dir: '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-6UMTsA'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_71e9b/fast
+        gmake[3]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-6UMTsA'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_71e9b.dir/build.make CMakeFiles/cmTC_71e9b.dir/build
+        gmake[4]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-6UMTsA'
+        Building C object CMakeFiles/cmTC_71e9b.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIC -Wall -Wno-unused-variable -Wno-switch -Wno-parentheses -Wno-missing-braces -Werror=return-type -fvisibility=hidden -Werror=vla -fno-math-errno -Werror=pointer-arith -std=gnu99 -Werror=incompatible-pointer-types -Werror=implicit-function-declaration -Werror=missing-field-initializers   -std=gnu11 -o CMakeFiles/cmTC_71e9b.dir/CheckIncludeFile.c.o -c /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-6UMTsA/CheckIncludeFile.c
+        /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-6UMTsA/CheckIncludeFile.c:1:10: fatal error: libusb.h: No such file or directory
+            1 | #include <libusb.h>
+              |          ^~~~~~~~~~
+        compilation terminated.
+        gmake[4]: *** [CMakeFiles/cmTC_71e9b.dir/build.make:78: CMakeFiles/cmTC_71e9b.dir/CheckIncludeFile.c.o] Error 1
+        gmake[4]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-6UMTsA'
+        gmake[3]: *** [Makefile:127: cmTC_71e9b/fast] Error 2
+        gmake[3]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-6UMTsA'
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "src/CMakeLists.txt:151 (check_include_file)"
+    checks:
+      - "Looking for libusb-1.0/libusb.h"
+    directories:
+      source: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-OzOyu3"
+      binary: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-OzOyu3"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -fPIC -Wall -Wno-unused-variable -Wno-switch -Wno-parentheses -Wno-missing-braces -Werror=return-type -fvisibility=hidden -Werror=vla -fno-math-errno -Werror=pointer-arith -std=gnu99 -Werror=incompatible-pointer-types -Werror=implicit-function-declaration -Werror=missing-field-initializers "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -rdynamic"
+    buildResult:
+      variable: "LIBUSB_VER"
+      cached: true
+      stdout: |
+        Change Dir: '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-OzOyu3'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6f091/fast
+        gmake[3]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-OzOyu3'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_6f091.dir/build.make CMakeFiles/cmTC_6f091.dir/build
+        gmake[4]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-OzOyu3'
+        Building C object CMakeFiles/cmTC_6f091.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIC -Wall -Wno-unused-variable -Wno-switch -Wno-parentheses -Wno-missing-braces -Werror=return-type -fvisibility=hidden -Werror=vla -fno-math-errno -Werror=pointer-arith -std=gnu99 -Werror=incompatible-pointer-types -Werror=implicit-function-declaration -Werror=missing-field-initializers   -std=gnu11 -o CMakeFiles/cmTC_6f091.dir/CheckIncludeFile.c.o -c /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-OzOyu3/CheckIncludeFile.c
+        Linking C executable cmTC_6f091
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6f091.dir/link.txt --verbose=1
+        /usr/bin/cc  -fPIC -Wall -Wno-unused-variable -Wno-switch -Wno-parentheses -Wno-missing-braces -Werror=return-type -fvisibility=hidden -Werror=vla -fno-math-errno -Werror=pointer-arith -std=gnu99 -Werror=incompatible-pointer-types -Werror=implicit-function-declaration -Werror=missing-field-initializers    -rdynamic  CMakeFiles/cmTC_6f091.dir/CheckIncludeFile.c.o -o cmTC_6f091  -lz 
+        gmake[4]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-OzOyu3'
+        gmake[3]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-OzOyu3'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "src/CMakeLists.txt:152 (check_include_file)"
+    checks:
+      - "Looking for libusb/libusb.h"
+    directories:
+      source: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-w6cQb2"
+      binary: "/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-w6cQb2"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -fPIC -Wall -Wno-unused-variable -Wno-switch -Wno-parentheses -Wno-missing-braces -Werror=return-type -fvisibility=hidden -Werror=vla -fno-math-errno -Werror=pointer-arith -std=gnu99 -Werror=incompatible-pointer-types -Werror=implicit-function-declaration -Werror=missing-field-initializers "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -rdynamic"
+    buildResult:
+      variable: "LIBUSB_NO_VER"
+      cached: true
+      stdout: |
+        Change Dir: '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-w6cQb2'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f539d/fast
+        gmake[3]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-w6cQb2'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f539d.dir/build.make CMakeFiles/cmTC_f539d.dir/build
+        gmake[4]: Entering directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-w6cQb2'
+        Building C object CMakeFiles/cmTC_f539d.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIC -Wall -Wno-unused-variable -Wno-switch -Wno-parentheses -Wno-missing-braces -Werror=return-type -fvisibility=hidden -Werror=vla -fno-math-errno -Werror=pointer-arith -std=gnu99 -Werror=incompatible-pointer-types -Werror=implicit-function-declaration -Werror=missing-field-initializers   -std=gnu11 -o CMakeFiles/cmTC_f539d.dir/CheckIncludeFile.c.o -c /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-w6cQb2/CheckIncludeFile.c
+        /home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-w6cQb2/CheckIncludeFile.c:1:10: fatal error: libusb/libusb.h: No such file or directory
+            1 | #include <libusb/libusb.h>
+              |          ^~~~~~~~~~~~~~~~~
+        compilation terminated.
+        gmake[4]: *** [CMakeFiles/cmTC_f539d.dir/build.make:78: CMakeFiles/cmTC_f539d.dir/CheckIncludeFile.c.o] Error 1
+        gmake[4]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-w6cQb2'
+        gmake[3]: *** [Makefile:127: cmTC_f539d/fast] Error 2
+        gmake[3]: Leaving directory '/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-prefix/src/libsurvive-build/CMakeFiles/CMakeScratch/TryCompile-w6cQb2'
+        
+      exitCode: 2
+...

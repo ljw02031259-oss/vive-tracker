@@ -1,0 +1,16 @@
+[01m[K/home/jongwon/vive_ws/src/vive_mujoco_cpp/src/vive_mujoco_viewer.cpp:[m[K In member function ‘[01m[Kvoid ViveMujocoViewer::[01;32m[Kset_fallback_pose[m[K()[m[K’:
+[01m[K/home/jongwon/vive_ws/src/vive_mujoco_cpp/src/vive_mujoco_viewer.cpp:147:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kx[m[K’ was not declared in this scope; did you mean ‘[01m[Kxr[m[K’?
+  147 |     double xr = ([01;31m[Kx[m[K - x0) * s;
+      |                  [01;31m[K^[m[K
+      |                  [32m[Kxr[m[K
+[01m[K/home/jongwon/vive_ws/src/vive_mujoco_cpp/src/vive_mujoco_viewer.cpp:148:18:[m[K [01;31m[Kerror: [m[K‘[01m[Ky[m[K’ was not declared in this scope; did you mean ‘[01m[Kyn[m[K’?
+  148 |     double yr = ([01;31m[Ky[m[K - y0) * s;
+      |                  [01;31m[K^[m[K
+      |                  [32m[Kyn[m[K
+[01m[K/home/jongwon/vive_ws/src/vive_mujoco_cpp/src/vive_mujoco_viewer.cpp:149:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kz[m[K’ was not declared in this scope; did you mean ‘[01m[Kzr[m[K’?
+  149 |     double zr = ([01;31m[Kz[m[K - z0) * s;
+      |                  [01;31m[K^[m[K
+      |                  [32m[Kzr[m[K
+gmake[2]: *** [CMakeFiles/vive_mujoco_viewer.dir/build.make:76: CMakeFiles/vive_mujoco_viewer.dir/src/vive_mujoco_viewer.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/vive_mujoco_viewer.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

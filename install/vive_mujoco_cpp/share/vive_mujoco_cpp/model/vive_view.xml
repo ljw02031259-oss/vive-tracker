@@ -1,0 +1,26 @@
+<mujoco model="vive_view">
+  <option timestep="0.002"/>
+
+  <visual>
+    <headlight ambient="0.8 0.8 0.8" diffuse="0.8 0.8 0.8" specular="0.2 0.2 0.2"/>
+    <rgba haze="0.15 0.25 0.35 1"/>
+  </visual>
+
+  <worldbody>
+    <light pos="0 0 3" dir="0 0 -1"/>
+    <geom type="plane" size="3 3 0.1" pos="0 0 0" rgba="0.8 0.8 0.8 1"/>
+
+    <body name="vive_tracker" mocap="true" pos="0 0 1">
+      <body name="tracker_visual" euler="0 0 0">
+        <geom type="sphere" size="0.15" rgba="0.3 0.3 0.3 1"/>
+        <!-- X축 (빨강) -->
+       <geom type="capsule" fromto="0 0 0 0.2 0 0" size="0.04" rgba="1 0 0 1"/>
+        <!-- Y축 (초록) -->
+        <geom type="capsule" fromto="0 0 0 0 0.2 0" size="0.04" rgba="0 1 0 1"/>
+        <!-- Z축 (파랑) -->
+        <geom type="capsule" fromto="0 0 0 0 0 0.2" size="0.04" rgba="0 0 1 1"/>
+        <site name="vive_tracker_site" type="sphere" size="0.03" rgba="0 1 0 1"/>
+      </body>  
+    </body>
+  </worldbody>
+</mujoco>

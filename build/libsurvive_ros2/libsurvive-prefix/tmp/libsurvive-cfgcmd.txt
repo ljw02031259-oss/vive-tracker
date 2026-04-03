@@ -1,0 +1,1 @@
+cmd='/usr/bin/cmake;-DCMAKE_INSTALL_PREFIX=/home/jongwon/vive_ws/build/libsurvive_ros2/libsurvive-install;-DCMAKE_BUILD_TYPE=Release;-GUnix Makefiles;-S;<SOURCE_DIR><SOURCE_SUBDIR>;-B;<BINARY_DIR>'
